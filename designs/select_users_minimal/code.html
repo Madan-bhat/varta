@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Select Users - New Group</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#e6cafa",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "on-secondary-container": "#455367",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#dce4e8",
+                        "tertiary-fixed": "#e6cafa",
+                        "outline": "#747c80",
+                        "on-primary-fixed": "#373f54",
+                        "primary-container": "#dae2fd",
+                        "on-primary-container": "#4a5167",
+                        "on-tertiary-fixed": "#422d53",
+                        "on-background": "#2c3437",
+                        "surface-bright": "#f7f9fb",
+                        "surface-dim": "#d4dbdf",
+                        "secondary-fixed": "#d5e3fc",
+                        "inverse-primary": "#dae2fd",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "primary": "#575f75",
+                        "on-surface-variant": "#596064",
+                        "inverse-surface": "#0b0f10",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface-container-low": "#f0f4f7",
+                        "surface-container": "#eaeff2",
+                        "secondary-container": "#d5e3fc",
+                        "error": "#a83836",
+                        "error-dim": "#67040d",
+                        "on-tertiary-container": "#564067",
+                        "surface": "#f7f9fb",
+                        "on-error": "#fff7f6",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#acb3b7",
+                        "on-secondary-fixed": "#324053",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container-highest": "#dce4e8",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-primary": "#f9f8ff",
+                        "secondary-dim": "#465468",
+                        "error-container": "#fa746f",
+                        "background": "#f7f9fb",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "surface-container-high": "#e3e9ed",
+                        "on-tertiary": "#fff6fe",
+                        "on-error-container": "#6e0a12",
+                        "tertiary-dim": "#604a72",
+                        "primary-fixed": "#dae2fd",
+                        "on-surface": "#2c3437",
+                        "primary-dim": "#4b5369",
+                        "tertiary": "#6d567f",
+                        "on-secondary": "#f8f8ff",
+                        "secondary": "#526074",
+                        "surface-tint": "#575f75"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Custom Checkbox Styling to match "Quiet Sentinel" */
+        input[type="checkbox"] {
+            appearance: none;
+            background-color: transparent;
+            margin: 0;
+            font: inherit;
+            width: 1.5em;
+            height: 1.5em;
+            border-radius: 0.25rem;
+            transform: translateY(-0.075em);
+            display: grid;
+            place-content: center;
+            border: 1px solid rgba(172, 179, 183, 0.4); /* outline-variant */
+            transition: all 0.2s ease-in-out;
+            cursor: pointer;
+        }
+
+        input[type="checkbox"]::before {
+            content: "";
+            width: 0.85em;
+            height: 0.85em;
+            transform: scale(0);
+            transition: 120ms transform ease-in-out;
+            box-shadow: inset 1em 1em var(--checked-color, #f9f8ff); /* on-primary */
+            transform-origin: center;
+            clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+        }
+
+        input[type="checkbox"]:checked {
+            background: linear-gradient(145deg, #575f75, #4b5369); /* primary to primary-dim */
+            border-color: transparent;
+        }
+
+        input[type="checkbox"]:checked::before {
+            transform: scale(1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-safe">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-between items-center px-6 h-16">
+<button aria-label="Close" class="hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors p-2 -ml-2 rounded-full Active: scale-95 duration-200 opacity-80">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">close</span>
+</button>
+<h1 class="font-manrope text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-50 font-bold tracking-widest">New Group</h1>
+<button class="text-blue-600 dark:text-blue-400 font-manrope text-sm font-semibold tracking-tight hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors px-3 py-1.5 rounded-full Active: scale-95 duration-200 opacity-80">
+            Next
+        </button>
+<div class="bg-slate-100 dark:bg-slate-800/50 h-[1px] w-full absolute bottom-0 left-0"></div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-4 max-w-2xl mx-auto space-y-8">
+<!-- Search Section -->
+<section class="relative">
+<div class="bg-surface-container-lowest ring-1 ring-outline-variant/20 rounded-md flex items-center px-4 py-3 shadow-[0_8px_30px_-10px_rgba(44,52,55,0.05)] focus-within:ring-2 focus-within:ring-primary-container transition-all">
+<span class="material-symbols-outlined text-outline mr-3">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface placeholder:text-outline p-0 font-body text-base" placeholder="Search contacts..." type="text"/>
+</div>
+</section>
+<!-- Selected Users Chips (Minimalist) -->
+<section class="flex flex-wrap gap-3">
+<!-- Chip 1 -->
+<div class="inline-flex items-center bg-surface-container-lowest ring-1 ring-outline-variant/10 rounded-full pl-1 pr-3 py-1 shadow-[0_2px_10px_-2px_rgba(44,52,55,0.03)] animate-[slideUp_0.3s_ease-out]">
+<img alt="Elena" class="w-6 h-6 rounded-full object-cover mr-2" data-alt="close up portrait of young woman with clear skin and neutral expression against soft light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg7WwagZjnrWSS0A9QFAKwQH6Hm2lpwv5xxnJdG9mDUUywJm2lrJm4q7xlNkige-FFAADYOWUDxoEcv0NqKTimYxnaeDrUf3UL_zG_rtnmm3YLUb1TqsRQ0ZjlxTnEzVIoPFLePof_USV1AOkah4lNTQ-ykQDkyrmo9u67Tu6ElgBFzyYXzP7MxLTPAkm8qORpqFuLhk2ih-ExvkUppuQJTp8C451OfaRykl3vobTIZ6AhoAcc_IU-qzjYyA8ohmAAWHUUQcFZge7G"/>
+<span class="text-sm font-medium text-on-surface">Elena</span>
+<button class="ml-2 text-outline hover:text-on-surface transition-colors flex items-center">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Chip 2 -->
+<div class="inline-flex items-center bg-surface-container-lowest ring-1 ring-outline-variant/10 rounded-full pl-1 pr-3 py-1 shadow-[0_2px_10px_-2px_rgba(44,52,55,0.03)] animate-[slideUp_0.4s_ease-out]">
+<img alt="Marcus" class="w-6 h-6 rounded-full object-cover mr-2" data-alt="portrait of serious man with short beard in natural soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9qgM6h2lt2ONf3wFMjYJy69fMMu_U62zNciYsw-sQATNOYWe8L6G_a0O8Kfz4eXXNtxAcFzikdBc0hUAYfuv1xUKl1gFqoTmXAq_lwlThpDWfLQS8N_4rUcSC1GrvOr6tws1sRDZW2sK7KVDyc0j7s-yf3xcZoHi3BfRTVAIbUiUTcr4CtZ9NneED2vbT8KM3_n5qF0bAqfWuKpW6EuDFkAL89rqPnyK3eRc80bujvqZuFm47N0aKGxRI_gtCivrCYWB8EqZ35WNd"/>
+<span class="text-sm font-medium text-on-surface">Marcus</span>
+<button class="ml-2 text-outline hover:text-on-surface transition-colors flex items-center">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+<!-- Chip 3 -->
+<div class="inline-flex items-center bg-surface-container-lowest ring-1 ring-outline-variant/10 rounded-full pl-1 pr-3 py-1 shadow-[0_2px_10px_-2px_rgba(44,52,55,0.03)] animate-[slideUp_0.5s_ease-out]">
+<div class="w-6 h-6 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center text-xs font-bold mr-2">
+                    JS
+                </div>
+<span class="text-sm font-medium text-on-surface">Julian</span>
+<button class="ml-2 text-outline hover:text-on-surface transition-colors flex items-center">
+<span class="material-symbols-outlined text-[16px]">close</span>
+</button>
+</div>
+</section>
+<!-- User List (Whitespace, no lines) -->
+<section class="space-y-6 pt-4">
+<!-- User Row 1 (Checked) -->
+<label class="flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Elena Rostova" class="w-12 h-12 rounded-full object-cover bg-surface-container-high" data-alt="close up portrait of young woman with clear skin and neutral expression against soft light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAO6S_gvW6T4qV8gifdZbXZ4bgctLSkM8PvcnWTxntaYKnCpsv6EW3-PVd9B3KnXsj4x643HPljqmF5Lxxr7Xvxamni3PY9fXS1DqRp4oIPbAi2jqBx8SvxVyJCO_GIyj4xW3U9DJITivqSOHRiLzS5PXfrVPC3P4_BqtJpHE4sIM0fIqTYf4sz_NRb0VTzkyIrtSQ-Qzy-nc6Dqx7LC0XT_4Z03AuZW36v-Z2STTDXKg5J8ezCXkBLOtqxjmjXGaoNPQpiJoX_1ty3"/>
+<div>
+<h3 class="font-semibold text-on-surface text-base">Elena Rostova</h3>
+<p class="text-sm text-on-surface-variant font-medium">Design Lead</p>
+</div>
+</div>
+<div class="pr-2">
+<input checked="" type="checkbox"/>
+</div>
+</label>
+<!-- User Row 2 (Checked) -->
+<label class="flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Marcus Chen" class="w-12 h-12 rounded-full object-cover bg-surface-container-high" data-alt="portrait of serious man with short beard in natural soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3-mtii-ivQh97vDFrlCC2x8gVvACs6I5O3MB2LvGO8_O7SS8y7OX3wgBp5kQMGJAyUkSBcyIopl02QlXnp-yV3FavdS2MeFYtBDPgBPSKDTReLfcncotuzdu20aOkt_ici6Br0xiCh0yi3lPz1gtBu0CFwOyggUFFF-5rbCWCHD_iZuFcC6oCDl0qUbWruOdkGvmZwKOLyPDIvnN3FwXq2xDiD31H9goTAM5A_CtaGFyI2KK4G-8OW82fQJ3B4Kb8tClRPQpM_wEZ"/>
+<div>
+<h3 class="font-semibold text-on-surface text-base">Marcus Chen</h3>
+<p class="text-sm text-on-surface-variant font-medium">Engineering</p>
+</div>
+</div>
+<div class="pr-2">
+<input checked="" type="checkbox"/>
+</div>
+</label>
+<!-- User Row 3 (Checked - Initials) -->
+<label class="flex items-center justify-between group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-lg">
+                        JS
+                    </div>
+<div>
+<h3 class="font-semibold text-on-surface text-base">Julian Silva</h3>
+<p class="text-sm text-on-surface-variant font-medium">Product Management</p>
+</div>
+</div>
+<div class="pr-2">
+<input checked="" type="checkbox"/>
+</div>
+</label>
+<!-- User Row 4 (Unchecked) -->
+<label class="flex items-center justify-between group cursor-pointer opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-4">
+<img alt="Sarah Jenkins" class="w-12 h-12 rounded-full object-cover bg-surface-container-high" data-alt="portrait of smiling woman with long brown hair in bright outdoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWxZtIPX35kKL3wNCzP08IaJTEakjqWL819JixB9hrqxktGPSlozSpHE6OoD9uH6V7IHhkI5U3nMueIERzdLP5RZdvHl-8g__r561VpOu7qHQZ_IQu9eTveAsbkTEaDjvQvPs17tDIo_fhF3S9zfkBuWYZFI8djZ7JKcWP2D9wnHIidgaT5c4UxN_lh26t-u0Z8Hh0TPOpmK42q1seK6x8qwnKbHwDUHKjfnU919HAaZsJYgxBi3vSfoDRtGy3p7uc_X9gYY0MycOy"/>
+<div>
+<h3 class="font-semibold text-on-surface text-base">Sarah Jenkins</h3>
+<p class="text-sm text-on-surface-variant font-medium">Marketing</p>
+</div>
+</div>
+<div class="pr-2">
+<input type="checkbox"/>
+</div>
+</label>
+<!-- User Row 5 (Unchecked) -->
+<label class="flex items-center justify-between group cursor-pointer opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-4">
+<img alt="David Kim" class="w-12 h-12 rounded-full object-cover bg-surface-container-high" data-alt="professional headshot of man wearing glasses looking directly at camera with neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAly9D2q5X9iWo1iLN8WI3YkZSSRDNRxIbzMiovdGO-0SjGyx5Z0bPqjc4lThzT6lrPLRFdyFyTlEWa5ZWEw7QDGZFFvHyGZALkYFMuv_vdz0rQf9BrDlIbd5PrrqucnNSkFugiC6ZNyxLn1we_cg9hvecW4UjhnYBsI05keBv77-LjIwV3C3XM_iSdcx9MBeOuKpG1Z59NGRLd0aA4nrMdz6_qyl713QmR8iLqdKaKKW4apNpvYfPzrRz8adDgDLtrAuQpoEDmunza"/>
+<div>
+<h3 class="font-semibold text-on-surface text-base">David Kim</h3>
+<p class="text-sm text-on-surface-variant font-medium">Operations</p>
+</div>
+</div>
+<div class="pr-2">
+<input type="checkbox"/>
+</div>
+</label>
+<!-- User Row 6 (Unchecked) -->
+<label class="flex items-center justify-between group cursor-pointer opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold text-lg">
+                        AW
+                    </div>
+<div>
+<h3 class="font-semibold text-on-surface text-base">Amanda Woods</h3>
+<p class="text-sm text-on-surface-variant font-medium">External Contractor</p>
+</div>
+</div>
+<div class="pr-2">
+<input type="checkbox"/>
+</div>
+</label>
+</section>
+<!-- Bottom padding for scrolling -->
+<div class="h-20"></div>
+</main>
+</body></html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sentinel - Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#564067",
+                        "inverse-surface": "#0b0f10",
+                        "secondary-container": "#d5e3fc",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "tertiary-fixed": "#e6cafa",
+                        "inverse-primary": "#dae2fd",
+                        "surface-container-low": "#f0f4f7",
+                        "error-container": "#fa746f",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eaeff2",
+                        "primary-dim": "#4b5369",
+                        "surface": "#f7f9fb",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "surface-dim": "#d4dbdf",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary": "#fff6fe",
+                        "on-primary-container": "#4a5167",
+                        "on-secondary-container": "#455367",
+                        "on-secondary-fixed": "#324053",
+                        "on-secondary": "#f8f8ff",
+                        "surface-tint": "#575f75",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed": "#373f54",
+                        "primary-container": "#dae2fd",
+                        "secondary-dim": "#465468",
+                        "secondary": "#526074",
+                        "surface-bright": "#f7f9fb",
+                        "on-surface-variant": "#596064",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-background": "#2c3437",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-error": "#fff7f6",
+                        "error-dim": "#67040d",
+                        "inverse-on-surface": "#9a9d9f",
+                        "tertiary-dim": "#604a72",
+                        "primary": "#575f75",
+                        "surface-container-high": "#e3e9ed",
+                        "on-surface": "#2c3437",
+                        "error": "#a83836",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "surface-container-highest": "#dce4e8",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "surface-variant": "#dce4e8",
+                        "on-primary": "#f9f8ff",
+                        "tertiary": "#6d567f",
+                        "on-error-container": "#6e0a12",
+                        "tertiary-container": "#e6cafa",
+                        "on-tertiary-fixed": "#422d53",
+                        "outline-variant": "#acb3b7",
+                        "outline": "#747c80"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center p-6 antialiased">
+<!-- Main Content Container -->
+<main class="w-full max-w-md bg-surface-container-low rounded-xl p-10 flex flex-col items-center">
+<!-- Header / Logo -->
+<div class="flex flex-col items-center text-center mb-10">
+<div class="w-16 h-16 bg-surface-container-lowest rounded-full flex items-center justify-center mb-6 shadow-[0_4px_40px_-4px_rgba(44,52,55,0.04)]">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="shield_lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+</div>
+<h1 class="font-headline text-[2rem] font-bold text-on-surface mb-2 tracking-tight">Sentinel</h1>
+<div class="inline-flex items-center bg-secondary-container px-3 py-1 rounded-sm">
+<span class="material-symbols-outlined text-sm text-on-secondary-container mr-1.5" data-icon="lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock</span>
+<p class="font-label text-xs font-semibold text-on-secondary-container tracking-[0.05rem] uppercase">Private messaging with end-to-end encryption</p>
+</div>
+</div>
+<!-- Login Form -->
+<form class="w-full flex flex-col space-y-6">
+<!-- Username Input -->
+<div class="flex flex-col space-y-2">
+<label class="font-label text-sm font-medium text-on-surface-variant" for="username">Username</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-0 rounded-md py-3 px-4 text-on-surface focus:ring-2 focus:ring-primary-container focus:outline-none transition-shadow shadow-[inset_0_0_0_1px_rgba(172,179,183,0.2)] placeholder-on-surface-variant/50" id="username" name="username" placeholder="Enter your username" type="text"/>
+</div>
+</div>
+<!-- Password Input (Error State) -->
+<div class="flex flex-col space-y-2">
+<label class="font-label text-sm font-medium text-on-surface-variant" for="password">Password</label>
+<div class="relative">
+<input class="w-full bg-error-container border-0 rounded-md py-3 px-4 text-on-error-container focus:ring-2 focus:ring-error focus:outline-none transition-shadow placeholder-on-error-container/50" id="password" name="password" placeholder="Enter your password" type="password" value="wrongpassword"/>
+</div>
+<div class="flex items-center text-on-error-container mt-1">
+<span class="material-symbols-outlined text-sm mr-1" data-icon="error" data-weight="fill" style="font-variation-settings: 'FILL' 1;">error</span>
+<p class="font-label text-xs font-medium">Invalid credentials. Please try again.</p>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col space-y-4 pt-4">
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-label font-semibold py-3.5 rounded-full hover:opacity-95 transition-opacity focus:outline-none focus:ring-2 focus:ring-primary-container focus:ring-offset-2 focus:ring-offset-background" type="submit">
+                    Login
+                </button>
+<button class="w-full bg-transparent text-primary font-label font-semibold py-3.5 rounded-full shadow-[inset_0_0_0_1px_rgba(172,179,183,0.2)] hover:bg-surface-container-highest transition-colors focus:outline-none" type="button">
+                    Create account
+                </button>
+</div>
+<div class="text-center mt-2">
+<a class="font-label text-sm text-primary hover:text-primary-dim transition-colors" href="#">Forgot your password?</a>
+</div>
+</form>
+</main>
+<!-- Footer Component from JSON Context -->
+<footer class="w-full flex flex-col items-center justify-center py-12 px-8 text-center mt-auto">
+<div class="no-border space-y-4 flex flex-col items-center">
+<div class="flex space-x-6">
+<a class="font-['Manrope'] text-[0.75rem] tracking-wide uppercase font-medium text-slate-400 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-blue-500 dark:hover:text-blue-300 transition-all" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-[0.75rem] tracking-wide uppercase font-medium text-slate-400 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-blue-500 dark:hover:text-blue-300 transition-all" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-[0.75rem] tracking-wide uppercase font-medium text-slate-400 dark:text-slate-500 opacity-80 hover:opacity-100 hover:text-blue-500 dark:hover:text-blue-300 transition-all" href="#">Security Whitepaper</a>
+</div>
+<p class="font-['Manrope'] text-[0.75rem] tracking-wide uppercase font-medium text-slate-500 dark:text-slate-400">© 2024 Sentinel Security. All data is end-to-end encrypted.</p>
+</div>
+</footer>
+</body></html>

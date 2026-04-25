@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Group Details - Creator View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "tertiary-fixed": "#e6cafa",
+                        "primary-container": "#dae2fd",
+                        "outline-variant": "#acb3b7",
+                        "secondary-container": "#d5e3fc",
+                        "tertiary": "#6d567f",
+                        "surface-container-high": "#e3e9ed",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "secondary": "#526074",
+                        "on-secondary-fixed": "#324053",
+                        "on-primary-fixed": "#373f54",
+                        "primary": "#575f75",
+                        "on-surface": "#2c3437",
+                        "on-tertiary-fixed": "#422d53",
+                        "on-error": "#fff7f6",
+                        "inverse-surface": "#0b0f10",
+                        "primary-fixed": "#dae2fd",
+                        "error": "#a83836",
+                        "secondary-fixed": "#d5e3fc",
+                        "surface-variant": "#dce4e8",
+                        "surface-container-highest": "#dce4e8",
+                        "on-primary-container": "#4a5167",
+                        "error-container": "#fa746f",
+                        "on-tertiary-container": "#564067",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-primary": "#f9f8ff",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "on-secondary": "#f8f8ff",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-container": "#eaeff2",
+                        "on-error-container": "#6e0a12",
+                        "on-surface-variant": "#596064",
+                        "primary-dim": "#4b5369",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface": "#f7f9fb",
+                        "inverse-primary": "#dae2fd",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#e6cafa",
+                        "error-dim": "#67040d",
+                        "background": "#f7f9fb",
+                        "surface-container-low": "#f0f4f7",
+                        "on-background": "#2c3437",
+                        "on-secondary-container": "#455367",
+                        "outline": "#747c80",
+                        "surface-dim": "#d4dbdf",
+                        "on-tertiary": "#fff6fe",
+                        "secondary-dim": "#465468",
+                        "tertiary-dim": "#604a72",
+                        "surface-bright": "#f7f9fb",
+                        "surface-tint": "#575f75",
+                        "status-success-container": "#d1fae5",
+                        "on-status-success": "#065f46",
+                        "status-pending-container": "#fef3c7",
+                        "on-status-pending": "#92400e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-24 md:pb-0">
+<!-- TopAppBar Semantic Shell -->
+<header class="w-full sticky top-0 z-50 bg-[#f7f9fb]/80 dark:bg-slate-900/80 backdrop-blur-md bg-slate-100/50 dark:bg-slate-800/50 shadow-[0_1px_0_0_rgba(0,0,0,0.05)] shadow-none">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-screen-xl mx-auto">
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors rounded-full p-2 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-semibold tracking-tight text-slate-800 dark:text-slate-100 text-lg tracking-widest uppercase text-slate-900 dark:text-slate-50">Secure Group</h1>
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors rounded-full p-2 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined text-[24px]">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow flex flex-col items-center w-full max-w-screen-md mx-auto px-4 py-8 space-y-8">
+<!-- Header Area -->
+<div class="w-full text-center space-y-2">
+<h2 class="text-3xl font-bold font-headline text-on-surface tracking-tight">Group Details</h2>
+<div class="inline-flex items-center bg-secondary-container text-on-secondary-container px-3 py-1.5 rounded-full text-sm font-label font-medium tracking-wide">
+<span class="material-symbols-outlined text-[16px] mr-1.5" style="font-variation-settings: 'FILL' 1;">shield_lock</span>
+                Encrypted Connection
+            </div>
+</div>
+<!-- Info Card -->
+<div class="w-full bg-surface-container-low p-6 rounded-xl relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent pointer-events-none"></div>
+<div class="flex items-start space-x-4 relative z-10">
+<span class="material-symbols-outlined text-primary text-[28px] mt-0.5" style="font-variation-settings: 'FILL' 1;">info</span>
+<div>
+<h3 class="text-base font-semibold font-headline text-on-surface mb-1">Message Visibility</h3>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed">
+                        Members can only see messages sent after they accept the invite. Previous history remains secured and private.
+                    </p>
+</div>
+</div>
+</div>
+<!-- Members Section -->
+<div class="w-full space-y-4">
+<div class="flex justify-between items-end mb-2">
+<h3 class="text-lg font-bold font-headline text-on-surface tracking-tight">Members (8)</h3>
+<span class="text-xs font-label text-on-surface-variant font-medium tracking-wider uppercase">Status</span>
+</div>
+<!-- Member List -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/10 overflow-hidden">
+<!-- Member 1 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high relative">
+<img alt="Avatar for alexander_h" class="w-full h-full object-cover" data-alt="Portrait of a young man with short dark hair wearing a casual blue shirt against a light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj15JTuai4L6w1IFKPjNW6zvuIdGTBfxQZ6oVlSG6ZXIhu1DAohDn--U1EDar3kbXbM7UzHUm0HK3CrSwjwGsUKjHGE4evsAfxzEEYcrC667O0amzNaeX-URDVyQwpqcri2XzIvNX3jznvhCOBGdQb7EkZSIvPtnt0ZJLheNHS9wRZqYU4x04veZk7G-toaBRYDOLFSDpqO38m2Zi5HMzMLbGCORpcT7MYGDjyzBsQnKHDVk8dLDoF9TUnoNPlclII-pVlFmmqaIrN"/>
+</div>
+<div>
+<p class="text-base font-semibold font-headline text-on-surface">@alexander_h</p>
+<p class="text-xs font-body text-on-surface-variant">Joined today</p>
+</div>
+</div>
+<div class="flex items-center bg-status-success-container/50 px-3 py-1 rounded-full border border-status-success-container">
+<span class="w-1.5 h-1.5 rounded-full bg-on-status-success mr-2"></span>
+<span class="text-xs font-label font-bold text-on-status-success tracking-wide">Accepted</span>
+</div>
+</div>
+<div class="h-px bg-surface-container-high w-full mx-4 max-w-[calc(100%-2rem)]"></div>
+<!-- Member 2 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high relative">
+<img alt="Avatar for sarah_design" class="w-full h-full object-cover" data-alt="Portrait of a young woman with long dark hair smiling softly against a blurred outdoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeQiC0WxZglYucNnR_ZFJ1TbhN6plIPIJ15pDTQMp0ama_zOQojzTe4jN7RHBEDa_ZxsDVeTuGoHVc_gX72JogvMi0EPPywYtH0aXKQ4kZMq4KTnQwTcLgm9OeRE22bZWEJ5NYVN0psVVGIM7OgPh1XtEWipH5Lw6NnLFV1t_PWJm-mAJSFe0aLusVLSCXmF2OoHTHJlIUewxlB1Nacj5xe9_lMHX8F8hDBrQ2a0tPKE5OPZDBDLQJ5gG4txB_0KzFRZz51MohPFXS"/>
+</div>
+<div>
+<p class="text-base font-semibold font-headline text-on-surface">@sarah_design</p>
+<p class="text-xs font-body text-on-surface-variant">Invited 2h ago</p>
+</div>
+</div>
+<div class="flex items-center bg-status-pending-container/50 px-3 py-1 rounded-full border border-status-pending-container">
+<span class="w-1.5 h-1.5 rounded-full bg-on-status-pending mr-2"></span>
+<span class="text-xs font-label font-bold text-on-status-pending tracking-wide">Pending</span>
+</div>
+</div>
+<div class="h-px bg-surface-container-high w-full mx-4 max-w-[calc(100%-2rem)]"></div>
+<!-- Member 3 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high relative">
+<div class="w-full h-full flex items-center justify-center bg-tertiary-container text-on-tertiary-container font-headline font-bold text-lg">
+                                DK
+                            </div>
+</div>
+<div>
+<p class="text-base font-semibold font-headline text-on-surface">@dev_kyle</p>
+<p class="text-xs font-body text-on-surface-variant">Joined yesterday</p>
+</div>
+</div>
+<div class="flex items-center bg-status-success-container/50 px-3 py-1 rounded-full border border-status-success-container">
+<span class="w-1.5 h-1.5 rounded-full bg-on-status-success mr-2"></span>
+<span class="text-xs font-label font-bold text-on-status-success tracking-wide">Accepted</span>
+</div>
+</div>
+<div class="h-px bg-surface-container-high w-full mx-4 max-w-[calc(100%-2rem)]"></div>
+<!-- Member 4 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-lowest">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high relative">
+<img alt="Avatar for security_lead" class="w-full h-full object-cover" data-alt="Portrait of a middle-aged man with short hair and glasses wearing a professional collared shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSxxunD0BElQfZkWAzmLzYyjtkQXfCqvH-SYXI9IoIQxrT34h5EBvefMV3gh4KnY1PdSp0R_UsV_lFFTkFXfNLYDPKgAp71aJ3akpptFTRENUZtBSLagfVnXvkwiSvRK1QhLTwpEUsIoGIRCV0iRJoEnpMJd6pYzONcvfEkTfWyEmUFVhelmjDncWLPlnl_ACLTQDL6s-CPj1LIbg_73UiLyMQL9rvdR8A1qvt0KAHC4LSWcAt7XdxNZ5Wr_nXQzAPtcPd7SHeffTt"/>
+</div>
+<div>
+<p class="text-base font-semibold font-headline text-on-surface">@security_lead</p>
+<p class="text-xs font-body text-on-surface-variant">Invited 1d ago</p>
+</div>
+</div>
+<div class="flex items-center bg-status-pending-container/50 px-3 py-1 rounded-full border border-status-pending-container">
+<span class="w-1.5 h-1.5 rounded-full bg-on-status-pending mr-2"></span>
+<span class="text-xs font-label font-bold text-on-status-pending tracking-wide">Pending</span>
+</div>
+</div>
+<!-- View All Button -->
+<div class="p-4 bg-surface-container-lowest text-center">
+<button class="text-sm font-label font-bold text-primary hover:text-primary-dim transition-colors tracking-wide uppercase">
+                        View All 8 Members
+                    </button>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="w-full pt-4">
+<button class="w-full py-4 rounded-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-headline font-bold text-base shadow-[0_4px_14px_0_rgba(44,52,55,0.1)] hover:shadow-[0_6px_20px_rgba(44,52,55,0.15)] transition-shadow active:scale-[0.98]">
+                Invite New Member
+            </button>
+</div>
+</main>
+<!-- BottomNavBar Semantic Shell -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 border-none bg-slate-50 dark:bg-slate-800 bg-[#f7f9fb]/80 dark:bg-slate-900/80 backdrop-blur-md shadow-[0_-4px_20px_0_rgba(0,0,0,0.04)]">
+<div class="flex justify-around items-center w-full px-4 py-3 pb-6">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">chat_bubble</span>
+<span class="font-['Manrope'] text-[11px] font-medium tracking-wide">Chats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-blue-600 after:rounded-full hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-['Manrope'] text-[11px] font-medium tracking-wide">Groups</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">contacts</span>
+<span class="font-['Manrope'] text-[11px] font-medium tracking-wide">Contacts</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-slate-900 dark:hover:text-slate-100 transition-colors active:scale-90 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[24px] mb-1">settings</span>
+<span class="font-['Manrope'] text-[11px] font-medium tracking-wide">Settings</span>
+</a>
+</div>
+</nav>
+</body></html>

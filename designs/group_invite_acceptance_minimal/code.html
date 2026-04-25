@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Group Invite - Secure Messenger</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#4e5c71",
+                    "secondary-container": "#d5e3fc",
+                    "on-secondary": "#f8f8ff",
+                    "surface-container": "#eaeff2",
+                    "primary": "#575f75",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "inverse-on-surface": "#9a9d9f",
+                    "primary-fixed": "#dae2fd",
+                    "on-error": "#fff7f6",
+                    "surface-variant": "#dce4e8",
+                    "surface-container-highest": "#dce4e8",
+                    "outline-variant": "#acb3b7",
+                    "tertiary-container": "#e6cafa",
+                    "tertiary-fixed": "#e6cafa",
+                    "surface": "#f7f9fb",
+                    "on-primary": "#f9f8ff",
+                    "primary-dim": "#4b5369",
+                    "surface-tint": "#575f75",
+                    "tertiary": "#6d567f",
+                    "on-primary-container": "#4a5167",
+                    "error": "#a83836",
+                    "background": "#f7f9fb",
+                    "surface-dim": "#d4dbdf",
+                    "outline": "#747c80",
+                    "tertiary-dim": "#604a72",
+                    "on-secondary-container": "#455367",
+                    "on-tertiary-container": "#564067",
+                    "on-secondary-fixed": "#324053",
+                    "primary-container": "#dae2fd",
+                    "on-tertiary": "#fff6fe",
+                    "on-error-container": "#6e0a12",
+                    "tertiary-fixed-dim": "#d8bceb",
+                    "secondary": "#526074",
+                    "on-surface": "#2c3437",
+                    "error-container": "#fa746f",
+                    "secondary-dim": "#465468",
+                    "on-tertiary-fixed-variant": "#604a71",
+                    "on-tertiary-fixed": "#422d53",
+                    "on-primary-fixed": "#373f54",
+                    "on-background": "#2c3437",
+                    "secondary-fixed": "#d5e3fc",
+                    "on-surface-variant": "#596064",
+                    "surface-container-low": "#f0f4f7",
+                    "secondary-fixed-dim": "#c7d5ed",
+                    "inverse-primary": "#dae2fd",
+                    "inverse-surface": "#0b0f10",
+                    "on-primary-fixed-variant": "#535b71",
+                    "surface-bright": "#f7f9fb",
+                    "error-dim": "#67040d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e3e9ed"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": ["Manrope", "sans-serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        /* Custom Utility for gradient angle to match design system requirement */
+        .bg-primary-gradient {
+            background-image: linear-gradient(145deg, #575f75, #4b5369);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar from JSON Anchors -->
+<header class="bg-[#f7f9fb] dark:bg-[#1a1c1e] docked full-width top-0 z-40 bg-[#f0f4f7] dark:bg-[#232629] flat no-line architecture">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-xl mx-auto">
+<!-- Leading: Avatar -->
+<div class="flex-shrink-0 cursor-pointer active:scale-98 transition-transform hover:opacity-80 transition-all duration-300">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden shadow-[0_4px_12px_rgba(44,52,55,0.05)] border-[0.5px] border-outline-variant/10">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="Profile photo of a young man with a neutral expression, soft lighting, professional headshot style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVPxQEUjYHPYAX8-9Nh4VX7gvW03rNEXT3h8g7FDwyIh-QsiKQqXvyl_4xTA41yQSpi12v-6D-99EmVQofJvIMcTgDdMEH0zv9NH8N--TXOnh1RHRt16hSay5rLXXlya90zZJLNZqYeC_rqqXNRmjO-l-P7zjhjtTomWZ47vV8VXfkOwccTV-YOujxu4_viRwQXmp--OGQ2L7mrGJJ8RQ63kCTa_txVLEbMLuSeZ8YFZIYHjVJ2XzSRvaFR7rb1GlWvRU3E_wBSUZJ"/>
+</div>
+</div>
+<!-- Headline -->
+<div class="flex-1 text-center">
+<h1 class="font-['Manrope'] text-sm tracking-[0.05rem] uppercase font-bold text-[#575f75] dark:text-[#dce4e8]">Secure Messenger</h1>
+</div>
+<!-- Trailing: Icon -->
+<div class="flex-shrink-0 cursor-pointer text-[#575f75] dark:text-[#dce4e8] active:scale-98 transition-transform hover:opacity-80 transition-all duration-300 flex items-center justify-center w-10 h-10">
+<span class="material-symbols-outlined" data-icon="shield">shield</span>
+</div>
+</div>
+</header>
+<!-- Main Canvas: Centered Transactional View -->
+<main class="flex-1 flex flex-col items-center justify-center p-6 md:p-12 relative overflow-hidden">
+<!-- Ambient Background Glow (Optional, for High-End Feel) -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-secondary-container/20 rounded-full blur-[80px] pointer-events-none -z-10"></div>
+<!-- Content Container (No lines, pure whitespace and tonal layout) -->
+<div class="w-full max-w-sm flex flex-col items-center text-center">
+<!-- Group Avatar -->
+<div class="relative mb-8">
+<!-- Outer subtle ring -->
+<div class="absolute inset-0 rounded-full bg-surface-container-high scale-110 opacity-50 blur-sm pointer-events-none"></div>
+<div class="w-32 h-32 rounded-full overflow-hidden shadow-[0_12px_32px_rgba(44,52,55,0.06)] relative z-10 bg-surface-container-lowest">
+<img alt="Project Chimera Avatar" class="w-full h-full object-cover" data-alt="Abstract fluid art forming a subtle, elegant chimera-like shape with soft gray and muted blue tones, highly textured and premium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcfIYIVoXUEd8O9feAvSPDO4gZGz51hRCPO0F9a5Nrh5z2ca03Als2F7JLEHWSWIRn9RtM6G1_tmGTSnwnEM7Vhxa5Mf-tMObLTYukPgcWXfQyPp7IWH_1QY_t70ftiD0k9l73qiIcBm4ilX-3k4CqBPHx5CGcZAbNcryY16QRCju8drQT99wj9Onn9zHwB1kSj0SQk9z92GOmu5A9IA7mpOpUhdH8VHGvqUFwz79aqxSaPamhYpSrLui_1XUhQuOVU95mS2g7MG5E"/>
+</div>
+</div>
+<!-- "Security Shield" Signature Component -->
+<div class="flex items-center justify-center gap-1.5 bg-secondary-container text-on-secondary-container px-3.5 py-1.5 rounded-DEFAULT mb-6 shadow-sm">
+<span class="material-symbols-outlined text-[0.875rem]" style="font-variation-settings: 'FILL' 1;">shield</span>
+<span class="font-label text-xs font-bold tracking-[0.05rem] uppercase">END-TO-END ENCRYPTED</span>
+</div>
+<!-- Headlines & Text -->
+<h2 class="font-headline text-[1.75rem] leading-tight font-extrabold text-on-surface mb-2 tracking-tight">Project Chimera</h2>
+<p class="font-body text-[0.9375rem] text-on-surface-variant font-medium mb-8">Invited by <span class="text-on-surface font-semibold">@architect_prime</span></p>
+<p class="font-body text-base text-on-surface-variant max-w-[280px] mb-12 leading-relaxed">
+                Join this encrypted group to start messaging.
+            </p>
+<!-- Actions (The Anchor) -->
+<div class="w-full flex flex-col gap-4">
+<!-- Primary Button: High pill shape, gradient -->
+<button class="w-full bg-primary-gradient text-on-primary rounded-full py-4 px-6 font-label font-bold tracking-wide transition-all duration-300 hover:shadow-[0_8px_24px_rgba(87,95,117,0.2)] hover:translate-y-[-2px] active:translate-y-[0px] active:scale-[0.98]">
+                    Accept Invite
+                </button>
+<!-- Secondary/Ghost Button -->
+<button class="w-full bg-transparent border border-outline-variant/20 text-primary rounded-full py-4 px-6 font-label font-bold tracking-wide transition-all duration-300 hover:bg-surface-container-low hover:border-outline-variant/40 active:scale-[0.98]">
+                    Decline
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar intentionally suppressed as this is a transactional intent page -->
+</body></html>

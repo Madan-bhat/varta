@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Add Members</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#f9f8ff",
+                      "error": "#a83836",
+                      "tertiary": "#6d567f",
+                      "inverse-primary": "#dae2fd",
+                      "surface-container-high": "#e3e9ed",
+                      "error-dim": "#67040d",
+                      "on-tertiary-container": "#564067",
+                      "secondary": "#526074",
+                      "on-primary-fixed-variant": "#535b71",
+                      "on-tertiary": "#fff6fe",
+                      "surface-container": "#eaeff2",
+                      "surface-variant": "#dce4e8",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#e6cafa",
+                      "surface-dim": "#d4dbdf",
+                      "surface-bright": "#f7f9fb",
+                      "on-background": "#2c3437",
+                      "surface": "#f7f9fb",
+                      "secondary-container": "#d5e3fc",
+                      "surface-tint": "#575f75",
+                      "outline-variant": "#acb3b7",
+                      "inverse-on-surface": "#9a9d9f",
+                      "on-error": "#fff7f6",
+                      "surface-container-low": "#f0f4f7",
+                      "on-primary-container": "#4a5167",
+                      "primary-fixed-dim": "#ccd4ee",
+                      "primary-fixed": "#dae2fd",
+                      "on-tertiary-fixed-variant": "#604a71",
+                      "tertiary-fixed-dim": "#d8bceb",
+                      "on-secondary-container": "#455367",
+                      "background": "#f7f9fb",
+                      "tertiary-dim": "#604a72",
+                      "on-secondary-fixed": "#324053",
+                      "on-surface": "#2c3437",
+                      "secondary-dim": "#465468",
+                      "on-secondary": "#f8f8ff",
+                      "outline": "#747c80",
+                      "tertiary-fixed": "#e6cafa",
+                      "on-tertiary-fixed": "#422d53",
+                      "secondary-fixed": "#d5e3fc",
+                      "surface-container-highest": "#dce4e8",
+                      "error-container": "#fa746f",
+                      "on-secondary-fixed-variant": "#4e5c71",
+                      "inverse-surface": "#0b0f10",
+                      "on-surface-variant": "#596064",
+                      "on-error-container": "#6e0a12",
+                      "primary": "#575f75",
+                      "secondary-fixed-dim": "#c7d5ed",
+                      "on-primary-fixed": "#373f54",
+                      "primary-container": "#dae2fd",
+                      "primary-dim": "#4b5369"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Manrope"
+                      ],
+                      "body": [
+                              "Manrope"
+                      ],
+                      "label": [
+                              "Manrope"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col pt-16 pb-24">
+<!-- TopAppBar -->
+<header class="bg-[#f7f9fb]/80 dark:bg-[#1a1c1e]/80 backdrop-blur-lg fixed top-0 w-full z-50 no-border tonal-layering bg-surface-container-low shadow-[0_4px_30px_rgba(0,0,0,0.03)] flex items-center justify-between px-6 h-16">
+<button aria-label="Go back" class="scale-95 active:scale-90 transition-transform hover:bg-[#f0f4f7] dark:hover:bg-[#2c3437] transition-colors p-2 rounded-full text-[#575f75] dark:text-[#dce4e8]">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] text-lg font-semibold tracking-tight text-[#2c3437] dark:text-[#f7f9fb] font-bold">Add Members</h1>
+<div class="w-10 h-10"></div> <!-- Spacer for center alignment -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6 space-y-6 max-w-md mx-auto w-full">
+<!-- Search Bar -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline-variant" data-icon="search">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-3 bg-surface-container-lowest rounded-xl text-on-surface border-none shadow-[0_4px_40px_rgba(44,52,55,0.04)] focus:ring-2 focus:ring-primary-container focus:outline-none transition-all placeholder:text-outline-variant" placeholder="Search by username..." type="text"/>
+</div>
+<!-- Section: Security Shield (Brand Requirement) -->
+<div class="flex justify-center mb-4">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 bg-secondary-container rounded-full">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" data-icon="shield">shield</span>
+<span class="text-xs font-semibold text-on-secondary-container tracking-wide uppercase">End-to-End Encrypted</span>
+</div>
+</div>
+<!-- User List -->
+<div class="space-y-2">
+<!-- Added User (Disabled) -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-xl opacity-60 pointer-events-none">
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="portrait of a confident man with glasses against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxAWzDdC3ch0D9rVwYPMykM77jCOktA9n7SoQfXICiMOI6VG4Zu2rLz7DMEk5mov9GNHhB_CvtnDPrOWwNGQIZNtyGHmpYAPTSCWcYmMFTWsTpaxOJCdrU0YVk3JSCg_bTni2Lbm6lsTpEpdqMagBUIpgXi2tR2ycFww1_booYPjp4WVVCk557t8i_bfK9b0EuLf4zqo5Nnc5a72lLsLMT45QpvNy9T-9JDdQKdnHMLoMD6BJesGkUBB5xeV4Oo8pZ-c-d71jhQrMO"/>
+<div>
+<h3 class="font-semibold text-on-surface">Alex Mercer</h3>
+<p class="text-sm text-outline-variant">@architect_prime</p>
+</div>
+</div>
+<span class="text-xs font-medium text-primary px-2 py-1 bg-surface-container-high rounded-full">Member</span>
+</div>
+<!-- Added User (Disabled) -->
+<div class="flex items-center justify-between p-4 bg-surface rounded-xl opacity-60 pointer-events-none">
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover grayscale" data-alt="smiling woman with short hair in a light sweater against a soft outdoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBCQiwy-p90En4_Ps1k5Aj4c3ylJ68AImuUnO6PiG64jqZPe8Wq7jkQIqCnziFt-8QXAfA31G8es-gzVH48jRPlm5VgOEDltUYYLOcNX0UDXC6TpJbB6QlbZNzBQZUxhZ9VBWWFfPDv6ZlFhSjCiXv7UuyKyOtFu2z0JmYK5kGMyQ2pKVmkRkUsRkv0xtKVx4zSHKYFk6eUdZe6oswbenA2clFo_0H_TLXe6Wc1Cwnwt6ycNqdGibYey0CwuvhjMnXwWzlGLC-1pOp"/>
+<div>
+<h3 class="font-semibold text-on-surface">Sarah Jenkins</h3>
+<p class="text-sm text-outline-variant">@safety_first</p>
+</div>
+</div>
+<span class="text-xs font-medium text-primary px-2 py-1 bg-surface-container-high rounded-full">Added</span>
+</div>
+<!-- Available User 1 -->
+<label class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_10px_rgba(44,52,55,0.02)] cursor-pointer active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" data-alt="professional headshot of a young woman smiling brightly in a studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPE9zRi5QvmtGKim8Zq4vHoSpEGdUPLssHKSWmZeQ8T0OGD1uxraO3JMu5WXCQgJoePisn8fDzzLtUZqS8P--qO1anAH97WW9DhnpxLfB4OwJ21mfviqCjUEoJ1MZ336fpRSIutXHzCuMWzcgQoT0Vbk1RAJGo47OHRbs_zZQl0HK458ggnPYVQO8OHaJ0r3h3uFSjScsI6r8oNvBqLDJVKB9K4U2nn_LUQL6Yzd8sO9SQUhAEAA8J4ASQy5xjx-iupE3Ih4s7MsJn"/>
+<div>
+<h3 class="font-semibold text-on-surface">Emily Chen</h3>
+<p class="text-sm text-on-surface-variant">@design_lead</p>
+</div>
+</div>
+<div class="relative flex items-center justify-center w-6 h-6">
+<input class="peer appearance-none w-6 h-6 rounded-full border-2 border-outline-variant checked:border-primary checked:bg-primary transition-all cursor-pointer" type="checkbox"/>
+<span class="material-symbols-outlined text-on-primary absolute pointer-events-none opacity-0 peer-checked:opacity-100 text-sm font-bold" data-icon="check">check</span>
+</div>
+</label>
+<!-- Available User 2 -->
+<label class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_10px_rgba(44,52,55,0.02)] cursor-pointer active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" data-alt="close up portrait of a young man with a slight smile looking directly at the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2MZ6VirHwMk4cKHZKeEa0iZwWTbRF4ulcMOtdQ1IyWH8ggzi9pcZqIN0MfgThZ9LvzZcSvPWuAPKzsqNp6QjkejHrJZJYe-ifnsUWhe9COgUeIFRY62esiSqXw18mEdfLharoa4TL4VSTRAXJKR1ECc0XaPKa4zWcYlPMzFyynOUVxZSXceC8Cw7dTu2TF6ZAoKHcncFbPkXcCpn04jj1g6K_viaJwzssN0LnNGf9udmQToFS2VkSNuyaHDxjVHaaxXk-ELmzV9y5"/>
+<div>
+<h3 class="font-semibold text-on-surface">Marcus Thorne</h3>
+<p class="text-sm text-on-surface-variant">@code_ninja</p>
+</div>
+</div>
+<div class="relative flex items-center justify-center w-6 h-6">
+<input class="peer appearance-none w-6 h-6 rounded-full border-2 border-outline-variant checked:border-primary checked:bg-primary transition-all cursor-pointer" type="checkbox"/>
+<span class="material-symbols-outlined text-on-primary absolute pointer-events-none opacity-0 peer-checked:opacity-100 text-sm font-bold" data-icon="check">check</span>
+</div>
+</label>
+<!-- Available User 3 -->
+<label class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl shadow-[0_2px_10px_rgba(44,52,55,0.02)] cursor-pointer active:scale-[0.98] transition-transform">
+<div class="flex items-center gap-4">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover" data-alt="portrait of a woman with curly hair looking thoughtful against a warm textured wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxylpVo85GhvKs192rr4EkJb3dwD7T1v1PBK_ZMIm-k5WZT6ITy1e04GpVFPdPCLCYsGORFBSz1zt5HtZQIydDA8YSEqit1qmQ0SvwYJ9cl1ILF6kRF6Kb4CEBsx-EjZ1oVB9NnJ23azkKgSOeLB0WrvuTLhzvtV2ejBiDt1JepCT9tEB_s1b0BYyAU8CTHvVlCUhJf-EAoh9rqBsTC0-yNErc6N8kcRqfnkbGbjcagNxopfI4_7hndzQOD3obiCDBQBi0M66arXxy"/>
+<div>
+<h3 class="font-semibold text-on-surface">Olivia Vance</h3>
+<p class="text-sm text-on-surface-variant">@pixel_perfect</p>
+</div>
+</div>
+<div class="relative flex items-center justify-center w-6 h-6">
+<input class="peer appearance-none w-6 h-6 rounded-full border-2 border-outline-variant checked:border-primary checked:bg-primary transition-all cursor-pointer" type="checkbox"/>
+<span class="material-symbols-outlined text-on-primary absolute pointer-events-none opacity-0 peer-checked:opacity-100 text-sm font-bold" data-icon="check">check</span>
+</div>
+</label>
+</div>
+<!-- Spacer for CTA -->
+<div class="h-20"></div>
+<!-- Fixed CTA Area -->
+<div class="fixed bottom-[88px] left-0 w-full px-4 flex justify-center z-40">
+<button class="w-full max-w-md bg-gradient-to-br from-primary to-primary-dim text-on-primary py-4 rounded-full font-semibold shadow-[0_8px_30px_rgba(87,95,117,0.2)] active:scale-95 transition-all text-center">
+                Send Invites
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<!-- Note: While a 'destination' check normally filters this out for transactional pages, the prompt explicitly demands "Include the shared BottomNavBar for consistent navigation." so it is included. -->
+<nav class="bg-[#f7f9fb]/90 dark:bg-[#1a1c1e]/90 backdrop-blur-2xl fixed bottom-0 w-full z-50 rounded-t-3xl no-border tonal-elevation-surface-container-low shadow-[0_-4px_40px_rgba(44,52,55,0.04)] fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 md:hidden">
+<button class="flex flex-col items-center justify-center text-[#acb3b7] dark:text-[#575f75] p-3 hover:opacity-80 transition-opacity tap-highlight-none active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-widest uppercase mt-1">Messages</span>
+</button>
+<!-- Active state for Groups as we are adding members to a group chat -->
+<button class="flex flex-col items-center justify-center text-[#575f75] dark:text-white bg-gradient-to-br from-[#575f75] to-[#4b5369] rounded-full p-3 shadow-lg hover:opacity-80 transition-opacity tap-highlight-none active:scale-95 transition-all">
+<span class="material-symbols-outlined text-white" data-icon="group" data-weight="fill">group</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#acb3b7] dark:text-[#575f75] p-3 hover:opacity-80 transition-opacity tap-highlight-none active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="person_book">person_book</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-widest uppercase mt-1">Contacts</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#acb3b7] dark:text-[#575f75] p-3 hover:opacity-80 transition-opacity tap-highlight-none active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Manrope'] text-[10px] font-medium tracking-widest uppercase mt-1">Settings</span>
+</button>
+</nav>
+</body></html>

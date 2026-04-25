@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Identity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#424752",
+                      "surface-dim": "#d8dae2",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#793100",
+                      "secondary": "#4a5f83",
+                      "tertiary": "#793100",
+                      "inverse-surface": "#2e3037",
+                      "inverse-primary": "#a9c7ff",
+                      "on-tertiary-container": "#ffcfb9",
+                      "on-primary-fixed": "#001b3d",
+                      "primary": "#00478d",
+                      "on-primary": "#ffffff",
+                      "surface-variant": "#e1e2ea",
+                      "on-secondary-fixed-variant": "#32476a",
+                      "secondary-fixed": "#d6e3ff",
+                      "primary-fixed-dim": "#a9c7ff",
+                      "on-background": "#191c21",
+                      "background": "#ffffff",
+                      "secondary-fixed-dim": "#b2c7f0",
+                      "on-secondary-container": "#475c80",
+                      "surface-container-low": "#f2f3fb",
+                      "on-primary-fixed-variant": "#00468c",
+                      "error-container": "#ffdad6",
+                      "surface-container": "#ecedf6",
+                      "surface-bright": "#f9f9ff",
+                      "primary-fixed": "#d6e3ff",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed": "#021b3c",
+                      "surface": "#ffffff",
+                      "outline": "#727783",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#341100",
+                      "surface-tint": "#005db6",
+                      "on-primary-container": "#c8daff",
+                      "secondary-container": "#c0d5ff",
+                      "outline-variant": "#c2c6d4",
+                      "inverse-on-surface": "#eff0f8",
+                      "tertiary-fixed": "#ffdbcb",
+                      "primary-container": "#005eb8",
+                      "on-surface": "#191c21",
+                      "tertiary-container": "#9f4300",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-fixed-dim": "#ffb691",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#e1e2ea",
+                      "surface-container-high": "#e7e8f0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Inter"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #191c21;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-white z-50">
+<div class="flex items-center justify-between px-6 py-6 w-full">
+<button class="text-on-surface hover:bg-surface-container-low transition-colors active:scale-95 duration-150 p-2 -ml-2 rounded-full flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline font-medium tracking-wide text-base text-on-surface">Create Identity</h1>
+<div class="w-10 h-10"></div> <!-- Spacer for balance -->
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 flex flex-col px-6 sm:px-8 md:px-12 max-w-2xl mx-auto w-full pt-20 pb-12">
+<!-- Canvas Core: Centered Input Area -->
+<div class="flex-1 flex flex-col justify-center w-full">
+<div class="mb-16 text-center md:text-left">
+<h2 class="font-headline text-3xl sm:text-4xl font-medium tracking-tight text-on-surface mb-4">Create your identity</h2>
+<p class="font-body text-base sm:text-lg text-on-surface-variant font-light">This is how others will find you.</p>
+</div>
+<div class="w-full max-w-md mx-auto md:mx-0">
+<div class="relative group">
+<input autocomplete="off" class="w-full bg-transparent text-on-surface font-body text-2xl md:text-3xl rounded-none px-0 py-4 border-0 border-b border-outline-variant outline-none focus:ring-0 focus:border-primary transition-all duration-300 placeholder:text-outline/40 font-light" placeholder="Choose a username" spellcheck="false" type="text" value="alex_secure"/>
+<div class="absolute inset-y-0 right-0 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="check" data-weight="light">check</span>
+</div>
+</div>
+<div class="mt-6 flex flex-col gap-3 px-1">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[18px]" data-icon="check">check</span>
+<span class="font-body text-sm font-medium tracking-wide">Username available</span>
+</div>
+<p class="font-body text-sm text-on-surface-variant/80 font-light tracking-wide">Use 3-20 characters, letters and numbers only.</p>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="mt-16 pt-8 w-full max-w-md mx-auto md:mx-0 flex flex-col items-center justify-end">
+<button class="w-full bg-on-surface text-surface rounded-full py-4 px-6 font-headline font-medium text-base hover:bg-on-surface/90 active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2 focus:outline-none focus:ring-2 focus:ring-on-surface focus:ring-offset-2">
+                Continue
+            </button>
+</div>
+</main>
+</body></html>

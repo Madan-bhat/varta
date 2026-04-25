@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat - Julian Vance</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#4a5167",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#dae2fd",
+                    "on-primary-fixed": "#373f54",
+                    "background": "#f7f9fb",
+                    "secondary": "#526074",
+                    "error-container": "#fa746f",
+                    "on-primary": "#f9f8ff",
+                    "tertiary-fixed-dim": "#d8bceb",
+                    "surface-dim": "#d4dbdf",
+                    "surface-container-highest": "#dce4e8",
+                    "primary": "#575f75",
+                    "on-surface": "#2c3437",
+                    "error": "#a83836",
+                    "on-tertiary-container": "#564067",
+                    "surface": "#f7f9fb",
+                    "inverse-on-surface": "#9a9d9f",
+                    "error-dim": "#67040d",
+                    "secondary-fixed-dim": "#c7d5ed",
+                    "primary-container": "#dae2fd",
+                    "outline-variant": "#acb3b7",
+                    "surface-container-high": "#e3e9ed",
+                    "secondary-container": "#d5e3fc",
+                    "outline": "#747c80",
+                    "on-tertiary-fixed": "#422d53",
+                    "on-secondary": "#f8f8ff",
+                    "tertiary-fixed": "#e6cafa",
+                    "tertiary-dim": "#604a72",
+                    "on-primary-fixed-variant": "#535b71",
+                    "tertiary-container": "#e6cafa",
+                    "on-secondary-fixed": "#324053",
+                    "inverse-surface": "#0b0f10",
+                    "on-secondary-fixed-variant": "#4e5c71",
+                    "tertiary": "#6d567f",
+                    "on-error-container": "#6e0a12",
+                    "surface-bright": "#f7f9fb",
+                    "surface-variant": "#dce4e8",
+                    "on-error": "#fff7f6",
+                    "on-tertiary-fixed-variant": "#604a71",
+                    "on-background": "#2c3437",
+                    "surface-container-low": "#f0f4f7",
+                    "on-secondary-container": "#455367",
+                    "primary-fixed-dim": "#ccd4ee",
+                    "secondary-fixed": "#d5e3fc",
+                    "on-surface-variant": "#596064",
+                    "primary-dim": "#4b5369",
+                    "on-tertiary": "#fff6fe",
+                    "surface-container": "#eaeff2",
+                    "secondary-dim": "#465468",
+                    "surface-tint": "#575f75",
+                    "inverse-primary": "#dae2fd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Manrope"
+                    ],
+                    "body": [
+                            "Manrope"
+                    ],
+                    "label": [
+                            "Manrope"
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body antialiased min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container">
+<!-- 
+        TopAppBar Shared Component 
+        Using Exact JSON execution styles for structural and color integrity as mandated.
+    -->
+<header class="flex items-center justify-between px-6 py-4 w-full sticky top-0 z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none flex-col relative">
+<div class="flex items-center justify-between w-full">
+<div class="flex items-center gap-4">
+<!-- Back action implies this is a task-focused screen, justifying the suppression of the BottomNavBar -->
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div class="flex items-center gap-3">
+<img alt="Julian Vance" class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="close up portrait of a professional man in soft natural lighting against a muted background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1pojdo3i8iwqF2bQnrMOETAn_RlOo6VrzSJHQGUvDr-6fOQY2vRc_p0tnozmy_unJ6QOLFExmzIRBhCjwZSbIDkL8f4-Xy1FRmHqB4lFgqPZ3k74JBIoS-_w2YJj2Cq2QqnllNOil_J8H6T7isAd8T23e2mt-b5kRW1-r56x65VStfnmm3oE5aJo58YACgEmLolKOBhgXlGOESnlozXXaxg8cS2ksSPFlabN3h2qx-aTjhmofT9E0DHRRdcukMsmVI_5417OMB2mZ"/>
+<h1 class="font-manrope text-[1.5rem] font-semibold tracking-tight text-slate-800 dark:text-slate-100">Julian Vance</h1>
+</div>
+</div>
+<button class="text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">more_vert</span>
+</button>
+</div>
+<!-- Separation Logic executed directly from JSON -->
+<div class="bg-slate-200/50 dark:bg-slate-800/50 h-[1px] w-full absolute bottom-0 left-0"></div>
+</header>
+<!-- Canvas Layer: Focus entirely on the conversation (The Quiet Sentinel approach) -->
+<main class="flex-1 overflow-y-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col max-w-4xl mx-auto w-full relative">
+<!-- Signature Component: The Security Shield -->
+<div class="mx-auto flex items-center gap-2 bg-secondary-container text-on-secondary-container rounded-full px-4 py-1.5 mb-8 shadow-[0_4px_40px_rgba(44,52,55,0.04)] ring-1 ring-white/50 w-fit">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-label text-xs tracking-[0.05rem] font-semibold uppercase">End-to-end encrypted</span>
+</div>
+<!-- Chat History -->
+<div class="flex-1 flex flex-col justify-end space-y-6 pb-4">
+<!-- Read Message (Past) -->
+<div class="flex flex-col gap-2 items-end w-full">
+<div class="bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-xl rounded-tr-[0.125rem] px-5 py-3 max-w-[85%] sm:max-w-[70%] text-[0.875rem] leading-relaxed shadow-[0_2px_10px_rgba(44,52,55,0.08)]">
+                    Hey Julian, did you manage to review the latest architectural drafts?
+                </div>
+<div class="flex items-center gap-1.5 mr-1">
+<span class="text-[0.6875rem] font-medium text-on-surface-variant tracking-wide">10:42 AM</span>
+<!-- Read Indicator (Two Blue Checks) -->
+<span class="material-symbols-outlined text-[16px] text-blue-500" style="font-variation-settings: 'FILL' 0;">done_all</span>
+</div>
+</div>
+<!-- Incoming Response Group -->
+<div class="flex flex-col gap-2 items-start w-full mt-6">
+<div class="bg-surface-container-highest text-on-surface rounded-xl rounded-tl-[0.125rem] px-5 py-3 max-w-[85%] sm:max-w-[70%] text-[0.875rem] leading-relaxed shadow-[0_2px_10px_rgba(44,52,55,0.04)] border border-white/40">
+                    Yes, I just finished looking through them.
+                </div>
+<div class="bg-surface-container-highest text-on-surface rounded-xl px-5 py-3 max-w-[85%] sm:max-w-[70%] text-[0.875rem] leading-relaxed shadow-[0_2px_10px_rgba(44,52,55,0.04)] border border-white/40">
+                    I'm particularly interested in your thoughts on the tonal layering approach we discussed. The lack of harsh borders makes a huge difference in the overall feel.
+                </div>
+<span class="text-[0.6875rem] font-medium text-on-surface-variant tracking-wide ml-1 mt-1">11:05 AM</span>
+</div>
+<!-- Outgoing Delivered Message -->
+<div class="flex flex-col gap-2 items-end w-full mt-6">
+<div class="bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-xl rounded-tr-[0.125rem] px-5 py-3 max-w-[85%] sm:max-w-[70%] text-[0.875rem] leading-relaxed shadow-[0_2px_10px_rgba(44,52,55,0.08)]">
+                    Exactly! The 'Quiet Sentinel' aesthetic is really coming through. I'll prepare the final presentation reflecting these changes for tomorrow.
+                </div>
+<div class="flex items-center gap-1.5 mr-1">
+<span class="text-[0.6875rem] font-medium text-on-surface-variant tracking-wide">11:12 AM</span>
+<!-- Delivered Indicator (Two Grey Checks) -->
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">done_all</span>
+</div>
+</div>
+<!-- Outgoing Sent Message (Just Now) -->
+<div class="flex flex-col gap-2 items-end w-full mt-6">
+<div class="bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-xl rounded-tr-[0.125rem] px-5 py-3 max-w-[85%] sm:max-w-[70%] text-[0.875rem] leading-relaxed shadow-[0_2px_10px_rgba(44,52,55,0.08)]">
+                    Let me know if you need anything else before I wrap up.
+                </div>
+<div class="flex items-center gap-1.5 mr-1">
+<span class="text-[0.6875rem] font-medium text-on-surface-variant tracking-wide">Just now</span>
+<!-- Sent Indicator (One Grey Check) -->
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" style="font-variation-settings: 'FILL' 0;">check</span>
+</div>
+</div>
+</div>
+</main>
+<!-- The Handshake: Input Bar Section -->
+<footer class="p-4 sm:px-6 lg:px-8 pb-8 md:pb-6 bg-background/80 backdrop-blur-xl sticky bottom-0 z-40 border-t border-surface-container-low">
+<div class="max-w-4xl mx-auto">
+<div class="flex items-end gap-3 bg-surface-container-lowest border border-outline-variant/20 rounded-md p-1.5 focus-within:ring-2 focus-within:ring-primary-container focus-within:border-transparent transition-all shadow-[0_4px_40px_rgba(44,52,55,0.06)] relative overflow-hidden group">
+<!-- Attachment Action -->
+<button class="p-2.5 text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center rounded-full hover:bg-surface-container-low shrink-0 mb-0.5">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 0;">attach_file</span>
+</button>
+<!-- Input Field -->
+<textarea class="flex-1 bg-transparent border-none focus:ring-0 text-[0.875rem] outline-none text-on-surface placeholder:text-outline-variant py-3 px-2 resize-none min-h-[44px] max-h-[120px]" placeholder="Type a message..." rows="1"></textarea>
+<!-- Send Action (Primary Anchor) -->
+<button class="p-2.5 text-on-primary bg-gradient-to-br from-primary to-primary-dim rounded-full hover:opacity-90 transition-all flex items-center justify-center shadow-sm shrink-0 mb-0.5 hover:shadow-md hover:-translate-y-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</div>
+</footer>
+</body></html>

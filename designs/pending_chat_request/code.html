@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Locked Chat Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#2e3037",
+                        "secondary": "#4a5f83",
+                        "tertiary-container": "#9f4300",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#d6e3ff",
+                        "inverse-primary": "#a9c7ff",
+                        "background": "#f9f9ff",
+                        "surface-container-low": "#f2f3fb",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-container-high": "#e7e8f0",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-secondary-fixed": "#021b3c",
+                        "error-container": "#ffdad6",
+                        "outline": "#727783",
+                        "tertiary-fixed-dim": "#ffb691",
+                        "surface-tint": "#005db6",
+                        "inverse-on-surface": "#eff0f8",
+                        "primary": "#00478d",
+                        "on-primary-container": "#c8daff",
+                        "outline-variant": "#c2c6d4",
+                        "on-secondary-container": "#475c80",
+                        "tertiary": "#793100",
+                        "surface-variant": "#e1e2ea",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#191c21",
+                        "surface-dim": "#d8dae2",
+                        "on-secondary-fixed-variant": "#32476a",
+                        "on-surface-variant": "#424752",
+                        "tertiary-fixed": "#ffdbcb",
+                        "surface-container": "#ecedf6",
+                        "on-primary-fixed": "#001b3d",
+                        "primary-container": "#005eb8",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#b2c7f0",
+                        "on-tertiary-container": "#ffcfb9",
+                        "on-tertiary-fixed": "#341100",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e1e2ea",
+                        "on-surface": "#191c21",
+                        "on-tertiary-fixed-variant": "#793100",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#c0d5ff",
+                        "surface-bright": "#f9f9ff",
+                        "on-primary-fixed-variant": "#00468c",
+                        "surface": "#f9f9ff",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9ff;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen flex flex-col antialiased selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Area -->
+<header class="flex items-center justify-between px-6 py-4 bg-surface-container-lowest shadow-[0_4px_32px_rgba(25,28,33,0.04)] z-10 sticky top-0">
+<div class="flex items-center gap-4">
+<button aria-label="Go back" class="text-on-surface-variant hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Avatar of @architect_prime" class="w-10 h-10 rounded-[9999px] object-cover ring-2 ring-surface-container-lowest shadow-sm" data-alt="Professional headshot of a man with short hair and a beard, wearing a dark shirt against a neutral background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2ZKyZeqyOmODz4T2cDS5lGgniOZt7fuBudNBADFFVI5nGbkgRH-oBDBi27VcJdNMRR0EnKwitAxo1dMDPGGnBNPqeCFCFfHKUzd5TOr7VKWI2715adqaQ5t0txLVWsE-ATtEFP8H-hHAy9IdjaRKo2qIXhuO8OFECndKsw2bhFO-S-HrtipxaPVQw7iixDBqPsVhP3gk15z_Ixngn5-CNSlOsT7MtElgbFXmS5pBdKVnpemlwFQ9bD46skFATUymvMcPnb3HIHXO_"/>
+<div aria-label="Offline status" class="absolute bottom-0 right-0 w-3 h-3 bg-surface-variant rounded-[9999px] border-2 border-surface-container-lowest"></div>
+</div>
+<div class="flex flex-col">
+<h1 class="text-lg font-bold tracking-tight text-on-surface leading-tight">@architect_prime</h1>
+<span class="text-xs font-medium text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">lock</span> End-to-End Encrypted
+                    </span>
+</div>
+</div>
+</div>
+<button aria-label="More options" class="text-on-surface-variant hover:text-on-surface transition-colors p-2">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</header>
+<!-- Main Content Area: The Locked State -->
+<main class="flex-1 flex flex-col items-center justify-center px-6 text-center relative overflow-hidden bg-surface">
+<!-- Subtle background texture/shape -->
+<div class="absolute inset-0 flex items-center justify-center opacity-30 pointer-events-none">
+<div class="w-64 h-64 rounded-[9999px] bg-surface-container-low blur-[80px]"></div>
+</div>
+<div class="max-w-md w-full flex flex-col items-center z-10 space-y-8">
+<!-- Icon/Visual Anchor -->
+<div class="w-24 h-24 rounded-[9999px] bg-surface-container-low flex items-center justify-center relative shadow-[0_8px_32px_rgba(25,28,33,0.02)] mb-4">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">lock</span>
+<div class="absolute -bottom-2 -right-2 w-10 h-10 rounded-[9999px] bg-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-xl text-on-surface-variant">hourglass_empty</span>
+</div>
+</div>
+<!-- Typography -->
+<div class="space-y-3">
+<h2 class="text-2xl font-bold tracking-tight text-on-surface leading-tight">Connection Pending</h2>
+<p class="text-base text-on-surface-variant leading-relaxed px-4">
+                    Waiting for <strong class="font-semibold text-on-surface">@architect_prime</strong> to accept your request. Secure messaging will begin once approved.
+                </p>
+</div>
+<!-- Action -->
+<div class="pt-6 w-full">
+<button class="w-full py-3.5 px-6 rounded-xl border border-outline-variant/30 text-on-surface font-semibold hover:bg-surface-variant/50 hover:text-error transition-all duration-200">
+                    Cancel Request
+                </button>
+</div>
+<p class="text-xs text-outline font-medium tracking-wide pt-4 flex items-center gap-1.5 justify-center">
+<span class="material-symbols-outlined text-[14px]">shield</span> SECURE VAULT ENVIRONMENT
+            </p>
+</div>
+</main>
+<!-- Bottom Input Area (Disabled State) -->
+<footer class="p-4 bg-surface-container-lowest pb-8 md:pb-6 relative z-10 border-t border-transparent shadow-[0_-4px_32px_rgba(25,28,33,0.03)]">
+<div class="max-w-3xl mx-auto flex items-center gap-3">
+<button aria-label="Attach file disabled" class="p-3 text-outline hover:text-on-surface-variant transition-colors rounded-xl bg-surface-container-low/50 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined">add</span>
+</button>
+<div class="flex-1 bg-surface-container-low rounded-xl px-4 py-3 flex items-center gap-3 opacity-60 cursor-not-allowed border border-transparent">
+<span class="material-symbols-outlined text-outline text-xl">lock</span>
+<input class="bg-transparent border-none w-full p-0 text-on-surface placeholder:text-outline focus:ring-0 cursor-not-allowed font-medium text-sm" disabled="" placeholder="Messaging locked..." type="text"/>
+</div>
+<button aria-label="Send message disabled" class="p-3 text-outline transition-colors rounded-xl bg-surface-container-low/50 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Privacy Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#ffffff",
+                        "on-surface": "#2c3437",
+                        "primary-fixed": "#dae2fd",
+                        "on-secondary-container": "#455367",
+                        "primary-dim": "#4b5369",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "on-tertiary-container": "#564067",
+                        "error-dim": "#67040d",
+                        "outline-variant": "#acb3b7",
+                        "tertiary-fixed": "#e6cafa",
+                        "on-error": "#fff7f6",
+                        "surface-bright": "#ffffff",
+                        "error": "#a83836",
+                        "error-container": "#fa746f",
+                        "on-surface-variant": "#596064",
+                        "surface-tint": "#575f75",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "primary": "#2563eb",
+                        "on-tertiary-fixed": "#422d53",
+                        "surface-dim": "#f8fafc",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface-container-low": "#f8fafc",
+                        "on-primary-container": "#ffffff",
+                        "on-primary-fixed-variant": "#535b71",
+                        "tertiary-dim": "#604a72",
+                        "surface-variant": "#f1f5f9",
+                        "primary-container": "#2563eb",
+                        "background": "#f8fafc",
+                        "on-secondary-fixed": "#324053",
+                        "on-primary-fixed": "#373f54",
+                        "inverse-surface": "#0b0f10",
+                        "inverse-on-surface": "#f8fafc",
+                        "on-tertiary": "#fff6fe",
+                        "on-secondary": "#f8f8ff",
+                        "tertiary": "#6d567f",
+                        "secondary-dim": "#465468",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "outline": "#94a3b8",
+                        "secondary-fixed": "#d5e3fc",
+                        "surface-container": "#f1f5f9",
+                        "inverse-primary": "#dae2fd",
+                        "surface-container-highest": "#e2e8f0",
+                        "surface-container-high": "#e2e8f0",
+                        "on-primary": "#ffffff",
+                        "on-background": "#2c3437",
+                        "tertiary-container": "#e6cafa",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "secondary": "#64748b",
+                        "on-error-container": "#6e0a12",
+                        "secondary-container": "#f1f5f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        /* Minimal Toggle Switch Styles */
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #2563eb;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #2563eb;
+        }
+        .toggle-checkbox:checked + .toggle-label:before {
+            transform: translateX(100%);
+            background-color: #ffffff;
+        }
+        .toggle-label {
+            width: 44px;
+            height: 24px;
+            background-color: #cbd5e1;
+            border-radius: 9999px;
+            position: relative;
+            cursor: pointer;
+            transition: background-color 0.2s ease-in-out;
+        }
+        .toggle-label:before {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 20px;
+            height: 20px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            transition: transform 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen pb-24">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-background/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-surface-container-high/30">
+<div class="flex items-center justify-between px-6 py-4 max-w-2xl mx-auto w-full">
+<button class="text-primary dark:text-blue-400 hover:bg-surface-container transition-colors rounded-full p-2 -ml-2 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined block text-[24px]">arrow_back</span>
+</button>
+<h1 class="text-[17px] font-semibold text-on-surface dark:text-slate-100 font-manrope antialiased tracking-tight">Privacy Settings</h1>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</div>
+</header>
+<main class="pt-28 px-6 max-w-2xl mx-auto space-y-16">
+<!-- Privacy Section -->
+<section class="space-y-6">
+<h2 class="text-secondary font-medium tracking-wider uppercase text-xs mb-2 px-2 opacity-80">Privacy</h2>
+<div class="bg-surface rounded-2xl shadow-sm border border-surface-container-highest/50 overflow-hidden">
+<!-- Option: Who can send requests -->
+<div class="p-6 transition-colors group">
+<div class="flex justify-between items-center mb-5">
+<span class="font-medium text-on-surface text-[15px]">Who can send requests</span>
+</div>
+<div class="space-y-4 pl-2">
+<label class="flex items-center space-x-4 cursor-pointer group/radio">
+<input checked="" class="form-radio text-primary border-outline focus:ring-primary focus:ring-1 focus:ring-offset-1 h-4 w-4 transition-colors duration-200" name="requests" type="radio"/>
+<span class="text-on-surface-variant text-[15px] group-hover/radio:text-on-surface transition-colors">Everyone</span>
+</label>
+<label class="flex items-center space-x-4 cursor-pointer group/radio">
+<input class="form-radio text-primary border-outline focus:ring-primary focus:ring-1 focus:ring-offset-1 h-4 w-4 transition-colors duration-200" name="requests" type="radio"/>
+<span class="text-on-surface-variant text-[15px] group-hover/radio:text-on-surface transition-colors">Only contacts</span>
+</label>
+<label class="flex items-center space-x-4 cursor-pointer group/radio">
+<input class="form-radio text-primary border-outline focus:ring-primary focus:ring-1 focus:ring-offset-1 h-4 w-4 transition-colors duration-200" name="requests" type="radio"/>
+<span class="text-on-surface-variant text-[15px] group-hover/radio:text-on-surface transition-colors">Nobody</span>
+</label>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container-highest/40 mx-6"></div>
+<!-- Option: Blocked users -->
+<div class="p-6 hover:bg-surface-container-low transition-colors group cursor-pointer flex justify-between items-center">
+<div class="flex items-center space-x-4">
+<div class="text-error/80">
+<span class="material-symbols-outlined block text-[22px]" style="font-variation-settings: 'FILL' 0;">block</span>
+</div>
+<span class="font-medium text-on-surface text-[15px]">Blocked users</span>
+</div>
+<div class="flex items-center space-x-3 text-on-surface-variant">
+<span class="text-[13px] bg-surface-container-high/50 text-secondary px-2.5 py-0.5 rounded-full font-medium">12</span>
+<span class="material-symbols-outlined block text-[20px] text-outline group-hover:translate-x-1 transition-transform duration-200">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Security & Backup Section -->
+<section class="space-y-6">
+<h2 class="text-secondary font-medium tracking-wider uppercase text-xs mb-2 px-2 opacity-80">Security &amp; Backup</h2>
+<div class="bg-surface rounded-2xl shadow-sm border border-surface-container-highest/50 overflow-hidden">
+<!-- Option: Cloud Backup -->
+<div class="p-6 hover:bg-surface-container-low transition-colors flex justify-between items-center">
+<div class="flex flex-col space-y-1.5">
+<span class="font-medium text-on-surface text-[15px]">Cloud Backup</span>
+<span class="text-[13px] text-secondary">Last backup: Today, 02:45 AM</span>
+</div>
+<div>
+<input checked="" class="toggle-checkbox hidden" id="cloud-backup-toggle" type="checkbox"/>
+<label class="toggle-label block" for="cloud-backup-toggle"></label>
+</div>
+</div>
+<div class="h-[1px] bg-surface-container-highest/40 mx-6"></div>
+<!-- Option: Backup Phrase -->
+<div class="p-6 hover:bg-surface-container-low transition-colors group cursor-pointer flex justify-between items-center">
+<div class="flex flex-col space-y-1.5">
+<span class="font-medium text-on-surface text-[15px] flex items-center space-x-2">
+<span>Backup Phrase</span>
+<span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</span>
+<span class="text-[13px] text-secondary">Manage your 12-word recovery phrase</span>
+</div>
+<span class="material-symbols-outlined block text-[20px] text-outline group-hover:translate-x-1 transition-transform duration-200">chevron_right</span>
+</div>
+</div>
+<!-- Security Shield Concept from Design System -->
+<div class="mt-12 flex justify-center pb-8">
+<div class="bg-surface border border-surface-container-highest/50 text-secondary px-5 py-2.5 rounded-full flex items-center space-x-2.5 shadow-sm">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0;">shield</span>
+<span class="text-[12px] font-medium tracking-wide">End-to-End Encrypted</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-surface/90 dark:bg-slate-950/90 backdrop-blur-md z-50 border-t border-surface-container-highest/30">
+<!-- Home: Inactive -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-slate-400 opacity-80 hover:opacity-100 hover:text-primary transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined block mb-1 text-[22px]">home</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Home</span>
+</a>
+<!-- Security: Inactive -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-slate-400 opacity-80 hover:opacity-100 hover:text-primary transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined block mb-1 text-[22px]">verified_user</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Security</span>
+</a>
+<!-- Privacy: ACTIVE -->
+<a class="flex flex-col items-center justify-center text-primary transition-all duration-300 ease-out" href="#">
+<div class="bg-primary/10 px-4 py-1 rounded-full mb-1">
+<span class="material-symbols-outlined block text-[22px]" style="font-variation-settings: 'FILL' 1;">fingerprint</span>
+</div>
+<span class="font-manrope text-[10px] font-semibold tracking-wide">Privacy</span>
+</a>
+<!-- Profile: Inactive -->
+<a class="flex flex-col items-center justify-center text-secondary dark:text-slate-400 opacity-80 hover:opacity-100 hover:text-primary transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined block mb-1 text-[22px]">person</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide">Profile</span>
+</a>
+</nav>
+</body></html>

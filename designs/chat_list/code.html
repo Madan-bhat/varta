@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Veritas - Chats</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#f8f8ff",
+                        "primary-container": "#dae2fd",
+                        "on-surface-variant": "#596064",
+                        "on-error": "#fff7f6",
+                        "on-tertiary-fixed": "#422d53",
+                        "error-dim": "#67040d",
+                        "on-secondary-container": "#455367",
+                        "primary": "#575f75",
+                        "tertiary-fixed": "#e6cafa",
+                        "secondary": "#526074",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "on-primary-container": "#4a5167",
+                        "surface-container-high": "#e3e9ed",
+                        "on-primary-fixed-variant": "#535b71",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "tertiary": "#6d567f",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f7f9fb",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "primary-dim": "#4b5369",
+                        "on-tertiary-container": "#564067",
+                        "on-secondary-fixed": "#324053",
+                        "surface-dim": "#d4dbdf",
+                        "primary-fixed": "#dae2fd",
+                        "on-surface": "#2c3437",
+                        "on-error-container": "#6e0a12",
+                        "inverse-surface": "#0b0f10",
+                        "background": "#f7f9fb",
+                        "tertiary-container": "#e6cafa",
+                        "outline": "#747c80",
+                        "surface-container": "#eaeff2",
+                        "on-primary-fixed": "#373f54",
+                        "surface-bright": "#f7f9fb",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "secondary-fixed": "#d5e3fc",
+                        "outline-variant": "#acb3b7",
+                        "surface-container-low": "#f0f4f7",
+                        "inverse-primary": "#dae2fd",
+                        "secondary-dim": "#465468",
+                        "error-container": "#fa746f",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "on-primary": "#f9f8ff",
+                        "on-background": "#2c3437",
+                        "tertiary-dim": "#604a72",
+                        "inverse-on-surface": "#9a9d9f",
+                        "surface-tint": "#575f75",
+                        "secondary-container": "#d5e3fc",
+                        "error": "#a83836",
+                        "surface-variant": "#dce4e8",
+                        "surface-container-highest": "#dce4e8",
+                        "on-tertiary": "#fff6fe"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #f7f9fb; }
+        .material-symbols-outlined { font-family: 'Material Symbols Outlined'; }
+        /* Tonal Layering Utilities */
+        .tonal-layer { background-color: #f0f4f7; }
+        .tonal-layer-elevated { background-color: #ffffff; }
+        /* Gradient Button */
+        .btn-primary-gradient { background: linear-gradient(145deg, #575f75, #4b5369); }
+        /* Focus Outline (The Handshake) */
+        .input-focus-glow:focus-within { box-shadow: 0 0 0 2px #dae2fd; }
+        /* Ghost Border */
+        .ghost-border { border: 1px solid rgba(172, 179, 183, 0.2); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24 md:pb-0 pt-16 md:pt-24 flex flex-col md:flex-row">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f9fb]/80 dark:bg-[#1a1c1e]/80 backdrop-blur-xl shadow-sm dark:shadow-none transition-transform flex items-center justify-between px-6 h-16 max-w-none md:hidden">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-variant flex items-center justify-center text-primary font-bold">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="close up professional headshot of a person with neutral expression in good lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2sj-7Mx-O0LBZwykHtQffzw-K1Jzhy1ikpe9tju9POxWjXOCAhCAnjKNj2pUEopgj-_HCpVZPhNbVdYl_WLO8AS9DbdH6V10QIwosAXL09RMc_yP9BcrOa96IdzkgR7Vv5bih0yENSbnFLw3p5WvRtZLj4xVi-S-sL2C4Fhi_Y7K4uyO6oqWlFr7jjMlOsrFj70ZRtM6Po4OZtQXEiwTSx9bN-MNBoKdmjHD91SAXMOFxb9PsBowWAvddQq7mk5hG9GG-Ra_aEKXA"/>
+</div>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-[#2c3437] dark:text-[#e3e9ed] font-headline text-center flex-1">Veritas</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#f0f4f7] dark:hover:bg-[#2c3437] transition-colors active:scale-95 text-[#2563EB] dark:text-[#4b89ff]">
+<span class="material-symbols-outlined">edit_square</span>
+</button>
+</header>
+<!-- SideNav (Web) -->
+<nav class="hidden md:flex flex-col w-64 fixed h-screen top-0 left-0 bg-surface-container-lowest z-40 pt-8 border-r ghost-border">
+<div class="px-6 mb-8 flex items-center justify-between">
+<h1 class="text-2xl font-extrabold tracking-tight text-on-surface font-headline">Veritas</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container-low transition-colors text-primary">
+<span class="material-symbols-outlined">edit_square</span>
+</button>
+</div>
+<div class="flex-1 px-4 space-y-2">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg bg-primary-container text-on-primary-container font-bold transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span>Chats</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">call</span>
+<span>Calls</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>People</span>
+</a>
+</div>
+<div class="p-4 mt-auto">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors font-medium" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Settings</span>
+</a>
+<div class="mt-4 px-4 py-3 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-variant">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="close up professional headshot of a person with neutral expression in good lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6FkD3DqMX1hL2EuyadfE1OBWHSHR-SoGqBXuIARtlRobEjPbqieZpe532aLZa3z8WE5SG-4e9_poyEU9IR0zGSTe6ibpvUxQiZM23nCRmmhN3f0E_0MDu26NuBmN_W8Ux1kFkjPb-FXPge995jB9GfU8DEcdH9U90Koz2TB6eIYUoNpUg0Ua3krsFIwWRTvem6vJgJUPVsFavnLNoy4KY3KZEEgncLfgIvJm2FEVohAXa61O8WzcrU6KNiGHEijg6jEwsCZIblGvG"/>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-on-surface">Alex R.</span>
+<span class="text-xs text-on-surface-variant">alex@veritas.com</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 px-4 md:px-8 max-w-4xl mx-auto w-full">
+<!-- Search Bar -->
+<div class="mt-4 md:mt-0 mb-8 sticky top-20 md:top-8 z-30 bg-surface/80 backdrop-blur-xl py-2">
+<div class="bg-surface-container-lowest rounded-md h-12 flex items-center px-4 input-focus-glow transition-shadow ghost-border">
+<span class="material-symbols-outlined text-outline-variant mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface text-sm w-full placeholder-on-surface-variant/70 font-body" placeholder="Search chats, messages, or contacts" type="text"/>
+</div>
+</div>
+<!-- Section Label -->
+<div class="flex items-center justify-between mb-4 px-2">
+<h2 class="text-sm font-bold tracking-[0.05rem] text-primary uppercase font-label">Recent</h2>
+<div class="flex items-center gap-1 bg-secondary-container text-on-secondary-container px-2 py-1 rounded-sm">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+<span class="text-[10px] font-bold tracking-wide uppercase font-label">End-to-End Encrypted</span>
+</div>
+</div>
+<!-- Chat List -->
+<div class="space-y-2">
+<!-- 1:1 Chat (Unread) -->
+<a class="flex items-center p-3 rounded-xl bg-surface-container-lowest hover:bg-surface-container-low transition-colors group relative overflow-hidden ghost-border block" href="#">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-1 h-8 bg-primary rounded-r-full"></div>
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-variant relative mr-4">
+<img alt="Sarah J." class="w-full h-full object-cover" data-alt="professional headshot of young woman looking at camera with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg8PMyEjX1nL0R6J1ir2nmXaOImwRg6lV44lfbfoQQGvxFjDdKqbKkEwTkAAGwVV6SinhsiQnmywhGYMK5DsrU1k3KBXE7lB5Ry6HodSkUh7coKFVRxn5_HqBvPFttCZ0clWQnd0bzI3cQBSUbQUk1xWR9QHQFGtGVfFvMRfQ89qUVqv_cvXpVmNiUofahYEyvtPXgOCPc_qrtUTRx16TERMaB8s6ov32wtO3kcvtm4P96LLjkfsaIRfNbqPQWgrNmGtLs0IB_IN1c"/>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-[#10B981] rounded-full border-2 border-surface-container-lowest"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-bold text-on-surface truncate text-base">Sarah Jenkins</h3>
+<span class="text-xs font-bold text-primary ml-2 flex-shrink-0">10:42 AM</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm font-bold text-on-surface truncate pr-2">The updated files are in the shared folder. Let me know when you...</p>
+<span class="flex-shrink-0 w-5 h-5 rounded-full bg-primary text-on-primary text-[10px] flex items-center justify-center font-bold">3</span>
+</div>
+</div>
+</a>
+<!-- Group Chat -->
+<a class="flex items-center p-3 rounded-xl bg-surface hover:bg-surface-container-low transition-colors group ghost-border block" href="#">
+<div class="w-12 h-12 rounded-xl flex-shrink-0 relative mr-4 bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<!-- Stacked Avatars for Group -->
+<div class="absolute top-1 left-1 w-6 h-6 rounded-full border border-surface-container-lowest overflow-hidden z-10">
+<img alt="Team member" class="w-full h-full object-cover" data-alt="headshot of smiling man with short hair in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ74WR2jdEl43mQc5OhRHjtY5Yh0WCdUobyllUiZfckdpBNG71wpWgpm11Tkv3Z_MlM86jX6znw8To2R4yKqGJc6Uli7NMQPYlETCk4NrvO3FHqB1ZnJ3QdPUBOkVJsn033R8zKdcC1VvmA1Q6NbjzhdOjjS3qATlOSKXj7PN-nPVqxUC3Gg1thel3l_QBn2voR4gehBatNcyL0zdcS4VRa2MfDDWxbgJC_30Yck0Jw4-716pm4sF7Nd1YGPZ1hStEM_T7REUrMUPX"/>
+</div>
+<div class="absolute bottom-1 right-1 w-6 h-6 rounded-full border border-surface-container-lowest overflow-hidden z-20">
+<img alt="Team member" class="w-full h-full object-cover" data-alt="headshot of smiling woman outdoors with blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8u-Rm46rVaC3srWuYzEmSyR3kaPlAk_CpQOOqhy3RKCObX4r5Yom9L_Z1nKk3dsO4T4N057j1o6ppETNQ-2aqPTglg3Bq5UYlIV7HDNETQeyaLbXxeU46ti6ftwuRlm62_zNjhi_nIbdK1rxn1hXNjUwwWhFAmU3ZcarV2xz8O149PbmssdExT38ege24Dwx3EUEnVP7V48D9w0cWQ3HLaBuXzV09EgNnMj65-jiJllmyKbiDPqVE4w3hmPMACE6rZYtGN6Be6eL9"/>
+</div>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-bold text-on-surface flex items-center gap-1 truncate text-base">
+                            Product Launch '24
+                            <span class="material-symbols-outlined text-[14px] text-on-surface-variant">group</span>
+</h3>
+<span class="text-xs text-on-surface-variant ml-2 flex-shrink-0">Yesterday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-on-surface-variant truncate pr-2"><span class="font-medium text-on-surface">David:</span> We need final approval on the copy by EOD.</p>
+</div>
+</div>
+</a>
+<!-- 1:1 Chat (Read) -->
+<a class="flex items-center p-3 rounded-xl bg-surface hover:bg-surface-container-low transition-colors group ghost-border block" href="#">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-variant mr-4">
+<span class="w-full h-full flex items-center justify-center text-on-surface-variant font-bold text-lg bg-surface-container-high">MK</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-semibold text-on-surface truncate text-base">Marcus K.</h3>
+<span class="text-xs text-on-surface-variant ml-2 flex-shrink-0">Yesterday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-on-surface-variant truncate pr-2">Sounds good to me. 👍</p>
+</div>
+</div>
+</a>
+<!-- 1:1 Chat (Read) -->
+<a class="flex items-center p-3 rounded-xl bg-surface hover:bg-surface-container-low transition-colors group ghost-border block" href="#">
+<div class="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-variant relative mr-4">
+<img alt="Liam" class="w-full h-full object-cover" data-alt="portrait of a man with glasses looking thoughtful in warm light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-W22S2V4r6EwQujdDVLSrz4syaQ6BEf0iGSxYJfzd0MfHa6E7JQMJFDbEcyrIpxehZr8wP6p17RdyXeFRwlyAKnO9uef1iI1wtrafye_E-PaYLdX-qbgUlTnc_m7XOHQDJC5lERMRw41F9LD-bV-KJCnnRv7A5s5_aIjWoRtc7mtCeR8wX_857CVZ4baMnXee-7QHiOViWtOj7pTkPaTZrhDdO5z1BsHeSx1W9gvVc0thRnK_kIAv8iiLrb5Z3xi5RcIe2ZDTWbN8"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-semibold text-on-surface truncate text-base">Liam Chen</h3>
+<span class="text-xs text-on-surface-variant ml-2 flex-shrink-0">Tuesday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-on-surface-variant truncate pr-2">Can we reschedule for tomorrow morning?</p>
+</div>
+</div>
+</a>
+<!-- Group Chat (Read) -->
+<a class="flex items-center p-3 rounded-xl bg-surface hover:bg-surface-container-low transition-colors group ghost-border block" href="#">
+<div class="w-12 h-12 rounded-xl flex-shrink-0 relative mr-4 bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl">campaign</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-semibold text-on-surface flex items-center gap-1 truncate text-base">
+                            Announcements
+                            <span class="material-symbols-outlined text-[14px] text-on-surface-variant">group</span>
+</h3>
+<span class="text-xs text-on-surface-variant ml-2 flex-shrink-0">Monday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-on-surface-variant truncate pr-2"><span class="font-medium text-on-surface">System:</span> Weekly maintenance scheduled for Friday 2AM.</p>
+</div>
+</div>
+</a>
+</div>
+</main>
+<!-- Floating Action Button (New Message) -->
+<button class="fixed bottom-20 md:bottom-8 right-6 w-14 h-14 rounded-full btn-primary-gradient text-on-primary flex items-center justify-center shadow-[0_8px_32px_rgba(44,52,55,0.15)] hover:-translate-y-1 transition-transform z-40">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">chat_add_on</span>
+</button>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-3 pb-safe bg-[#f7f9fb]/80 dark:bg-[#1a1c1e]/80 backdrop-blur-xl rounded-t-none z-50 shadow-[0_-4px_20px_0_rgba(0,0,0,0.04)] md:hidden">
+<a class="flex flex-col items-center justify-center text-[#2563EB] dark:text-[#4b89ff] font-bold hover:opacity-80 transition-opacity active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Chats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#acb3b7] hover:opacity-80 transition-opacity active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">call</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Calls</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#acb3b7] hover:opacity-80 transition-opacity active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">People</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#acb3b7] hover:opacity-80 transition-opacity active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-manrope text-[10px] font-medium tracking-wide uppercase mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

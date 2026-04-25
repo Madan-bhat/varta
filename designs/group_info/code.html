@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Group Details - Secure Messaging</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#acb3b7",
+                        "on-secondary-fixed": "#324053",
+                        "surface-container-highest": "#dce4e8",
+                        "inverse-on-surface": "#9a9d9f",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-primary": "#f9f8ff",
+                        "secondary-dim": "#465468",
+                        "error-container": "#fa746f",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "background": "#f7f9fb",
+                        "surface-container-high": "#e3e9ed",
+                        "on-error-container": "#6e0a12",
+                        "on-tertiary": "#fff6fe",
+                        "tertiary-dim": "#604a72",
+                        "primary-fixed": "#dae2fd",
+                        "on-surface": "#2c3437",
+                        "primary-dim": "#4b5369",
+                        "tertiary": "#6d567f",
+                        "on-secondary": "#f8f8ff",
+                        "secondary": "#526074",
+                        "surface-tint": "#575f75",
+                        "on-secondary-container": "#455367",
+                        "tertiary-container": "#e6cafa",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-variant": "#dce4e8",
+                        "tertiary-fixed": "#e6cafa",
+                        "outline": "#747c80",
+                        "on-primary-fixed": "#373f54",
+                        "on-primary-container": "#4a5167",
+                        "primary-container": "#dae2fd",
+                        "on-tertiary-fixed": "#422d53",
+                        "on-background": "#2c3437",
+                        "surface-bright": "#f7f9fb",
+                        "surface-dim": "#d4dbdf",
+                        "secondary-fixed": "#d5e3fc",
+                        "inverse-primary": "#dae2fd",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "primary": "#575f75",
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#596064",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface-container-low": "#f0f4f7",
+                        "surface-container": "#eaeff2",
+                        "secondary-container": "#d5e3fc",
+                        "error-dim": "#67040d",
+                        "error": "#a83836",
+                        "on-tertiary-container": "#564067",
+                        "surface": "#f7f9fb",
+                        "on-error": "#fff7f6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 z-50 shadow-[0_4px_40px_rgba(44,52,55,0.04)] bg-[#f7f9fb]/80 dark:bg-slate-950/80 backdrop-blur-xl no-border tonal-layering-via-bg-shift sticky">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-2xl mx-auto">
+<button class="text-[#2563EB] dark:text-blue-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 transition-transform duration-200 ease-out p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-manrope text-sm tracking-[0.05rem] uppercase font-bold text-[#2c3437] dark:text-slate-100">Group Details</h1>
+<button class="text-[#2563EB] dark:text-blue-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-colors scale-95 transition-transform duration-200 ease-out p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 pt-12">
+<!-- Group Identity -->
+<section class="flex flex-col items-center justify-center mb-16">
+<div class="w-32 h-32 rounded-full bg-surface-container-high flex items-center justify-center mb-6 shadow-[0_10px_40px_rgba(44,52,55,0.08)] overflow-hidden">
+<img alt="Group Avatar" class="w-full h-full object-cover" data-alt="Abstract geometric low poly background in deep blue and silver tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFZ-XiUgSCItvMWqH0P4goaaoh2hYv5SIUA30uTzUWoPirWXoVnCVC4YQCuKbMD9bywzpSxMRT8Zd8tiO2WWbbTmcCsjj5ieDHctPtNwNiXZ8NzzC31s9mhnxEy9dlW1GaNyz8u9BjjXqsmR9rUJagzhu3dQ3fMnAsmQ38vGwI0W9oKZKCLgyH91xW-ESuSS0Fa5wmvCSLrUOpcRxNg9pRdl43WK9AfnPF2yiwmPa3UJVoiYXVveQe52iSVrQ3BUpGscPBTRJ0nXul"/>
+</div>
+<h2 class="text-3xl font-headline font-bold text-on-surface mb-2 tracking-tight">Project Sentinel</h2>
+<div class="flex items-center space-x-2 bg-secondary-container px-4 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-on-secondary-container" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="text-xs font-label font-bold text-on-secondary-container tracking-[0.05rem] uppercase">End-to-End Encrypted</span>
+</div>
+</section>
+<!-- Actions Container (Bento Style) -->
+<section class="grid grid-cols-2 gap-4 mb-12">
+<button class="bg-surface-container-lowest rounded-xl p-6 flex flex-col items-center justify-center shadow-[0_4px_20px_rgba(44,52,55,0.02)] hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="person_add">person_add</span>
+</div>
+<span class="font-body font-semibold text-sm text-on-surface">Add Members</span>
+</button>
+<button class="bg-surface-container-lowest rounded-xl p-6 flex flex-col items-center justify-center shadow-[0_4px_20px_rgba(44,52,55,0.02)] hover:bg-surface-container-low transition-colors group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="link">link</span>
+</div>
+<span class="font-body font-semibold text-sm text-on-surface">Invite Link</span>
+</button>
+</section>
+<!-- Members Section -->
+<section class="mb-12">
+<div class="flex justify-between items-end mb-6 px-2">
+<h3 class="font-headline font-bold text-lg text-on-surface">Members <span class="text-on-surface-variant font-medium">(12)</span></h3>
+<button class="text-sm font-label font-bold text-primary tracking-wide uppercase hover:text-primary-dim transition-colors">Search</button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_20px_rgba(44,52,55,0.02)] overflow-hidden">
+<!-- Member Item -->
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Portrait of a young man with glasses against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAiKNXYTXqf3S4beIp4vr7woAVt7hUzvDBN7QLnPZ0Ka8zcnWdMwXPnBRJn3QlNHskJ2i2jmoh6D4TyWCLJKh8F89kDTSNQRE9-0FnQ9MMir21WMcRUEywIpy8Ro4ZUCTm3QDzGMJEDsRdmFd7DOEy78RC4f3o5j5kILzJzRnvkuuAfjHkEo9UVTl9c_wmFR61bR0X-Rkb9ZSph87b9nwn4y-EyZkV456BqLiieD4fHdo1nzsQKy6okb3K1eHuuvc95xa5db5qv-za"/>
+</div>
+<div>
+<p class="font-body font-semibold text-on-surface text-sm">Alexander Pierce</p>
+<p class="font-body text-on-surface-variant text-xs mt-0.5">@architect_prime</p>
+</div>
+</div>
+<span class="text-[10px] font-label font-bold uppercase tracking-wider text-primary px-3 py-1 bg-primary-container rounded-full">Admin</span>
+</div>
+<!-- Member Item -->
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Portrait of a smiling woman with dark hair against a light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_IRv5BPnvu5R6gR7rqFznjwRPy1-ncvRzVhR5Ze-RbHSpcUScO4UxWiO-rWVxuruX7FNfKO-YwGTr-wlbSNB05Bo1me6G2lDKSN1UCqWm6Qsnjkok6Z8TSwU5_xxvgGcibMop34Tv1ZdmV-AS4XHrzsm8k9l8cIxBUFPu9sdGQXgn4z-Okkh7CkMzijnByyvFqIFdZcuqBWdl2Dbz1FidPjo-UOt4df96bm9r4KFQM_KM-wSBu7nGM0vMbuStJYYwTdQ879oT9OOA"/>
+</div>
+<div>
+<p class="font-body font-semibold text-on-surface text-sm">Sarah Vance</p>
+<p class="font-body text-on-surface-variant text-xs mt-0.5">@user_vance</p>
+</div>
+</div>
+<div class="flex items-center space-x-1.5">
+<div class="w-2 h-2 rounded-full bg-[#10B981]"></div>
+<span class="text-xs font-body text-on-surface-variant">Accepted</span>
+</div>
+</div>
+<!-- Member Item -->
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest flex items-center justify-center text-on-surface-variant font-headline font-bold text-lg">
+                            M
+                        </div>
+<div>
+<p class="font-body font-semibold text-on-surface text-sm">Marcus Chen</p>
+<p class="font-body text-on-surface-variant text-xs mt-0.5">+1 (555) 019-2834</p>
+</div>
+</div>
+<div class="flex items-center space-x-1.5 opacity-60">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+<span class="text-xs font-body text-on-surface-variant">Pending</span>
+</div>
+</div>
+<!-- Member Item -->
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Portrait of a woman with short hair against a neutral gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmv4ynfFfZAgJilYtdJqSMzdbA8L_wfI_fSBdGH2OZIgkfLkzWQSw34ZqijXtDPRZlxub9I2RaAAh9zGCsxBHi7PBeHM7SySTrSlqA6ZaQHh39s_Qxg7IvOqYLGp-LkC55HPnpVPpclTob-I2y5sT2I2mfM0SFeOs-S4WsIH0Jpwn-ijtFXWKjjDuta9WRyyPxiCqOgrhdcp62fqoCS7d8hQpD-0HyVPHDo3PPe3GX1FKIDHWUIXtJYFFJvhAAmBTuBu9-KF1oa7Tb"/>
+</div>
+<div>
+<p class="font-body font-semibold text-on-surface text-sm">Elena Rostova</p>
+<p class="font-body text-on-surface-variant text-xs mt-0.5">@elena_r</p>
+</div>
+</div>
+<div class="flex items-center space-x-1.5">
+<div class="w-2 h-2 rounded-full bg-[#10B981]"></div>
+<span class="text-xs font-body text-on-surface-variant">Accepted</span>
+</div>
+</div>
+</div>
+<button class="w-full text-center py-4 text-sm font-label font-bold text-primary tracking-wide uppercase hover:text-primary-dim transition-colors mt-2">View All 12 Members</button>
+</section>
+<!-- Danger Zone -->
+<section class="mt-8 mb-8">
+<button class="w-full bg-surface-container-lowest rounded-xl p-4 flex items-center justify-center space-x-3 text-error hover:bg-error-container/10 transition-colors border border-error-container/30 shadow-[0_4px_20px_rgba(44,52,55,0.02)]">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-body font-bold text-sm">Leave Group</span>
+</button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<!-- Suppressed: Settings/Details screens are linear/focused paths off the main navigation. According to the Semantic Shell Mandate, navigation is excluded here to prioritize the content canvas. -->
+</body></html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Your Backup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-tint": "#575f75",
+                        "secondary": "#526074",
+                        "on-secondary": "#f8f8ff",
+                        "tertiary": "#6d567f",
+                        "on-surface": "#2c3437",
+                        "primary-dim": "#4b5369",
+                        "primary-fixed": "#dae2fd",
+                        "tertiary-dim": "#604a72",
+                        "on-error-container": "#6e0a12",
+                        "on-tertiary": "#fff6fe",
+                        "surface-container-high": "#e3e9ed",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "background": "#f7f9fb",
+                        "on-primary-fixed-variant": "#535b71",
+                        "on-primary": "#f9f8ff",
+                        "secondary-dim": "#465468",
+                        "error-container": "#fa746f",
+                        "surface-container-highest": "#dce4e8",
+                        "inverse-on-surface": "#9a9d9f",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "outline-variant": "#acb3b7",
+                        "on-secondary-fixed": "#324053",
+                        "surface": "#f7f9fb",
+                        "on-error": "#fff7f6",
+                        "on-tertiary-container": "#564067",
+                        "error-dim": "#67040d",
+                        "error": "#a83836",
+                        "secondary-container": "#d5e3fc",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "surface-container-low": "#f0f4f7",
+                        "surface-container": "#eaeff2",
+                        "inverse-surface": "#0b0f10",
+                        "on-surface-variant": "#596064",
+                        "inverse-primary": "#dae2fd",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "primary": "#575f75",
+                        "surface-dim": "#d4dbdf",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-background": "#2c3437",
+                        "surface-bright": "#f7f9fb",
+                        "on-primary-container": "#4a5167",
+                        "primary-container": "#dae2fd",
+                        "on-tertiary-fixed": "#422d53",
+                        "tertiary-fixed": "#e6cafa",
+                        "outline": "#747c80",
+                        "on-primary-fixed": "#373f54",
+                        "surface-variant": "#dce4e8",
+                        "on-secondary-container": "#455367",
+                        "tertiary-container": "#e6cafa",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col items-center justify-center p-6 md:p-12 relative overflow-hidden">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm shadow-slate-200/50 dark:shadow-none flex items-center justify-between px-6 py-4">
+<button aria-label="Go back" class="text-slate-700 dark:text-slate-200 hover:opacity-70 transition-opacity active:scale-95 duration-200 flex items-center justify-center p-2 rounded-full bg-surface-container-low">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;">arrow_back</span>
+</button>
+<h1 class="text-slate-900 dark:text-slate-50 font-bold tracking-tight text-lg">Secure Backup</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-md mx-auto flex flex-col gap-8 mt-24 pb-32">
+<!-- Header Section -->
+<div class="flex flex-col items-center text-center gap-4">
+<!-- Security Shield Icon -->
+<div class="w-16 h-16 rounded-full bg-surface-container-lowest flex items-center justify-center shadow-[0_8px_30px_rgba(44,52,55,0.06)] mb-2 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/30 to-transparent"></div>
+<span class="material-symbols-outlined text-3xl text-primary relative z-10" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;">encrypted</span>
+</div>
+<h2 class="text-3xl font-headline font-bold text-on-surface tracking-tight">Secure Your Backup</h2>
+<p class="text-sm font-body text-on-surface-variant max-w-[280px]">
+                This password encrypts your backup and is stored only on your device.
+            </p>
+</div>
+<!-- Form Section -->
+<form class="flex flex-col gap-6" onsubmit="event.preventDefault();">
+<!-- Inputs container with tonal layering -->
+<div class="flex flex-col gap-4 p-6 bg-surface-container-lowest rounded-xl shadow-[0_8px_40px_rgba(44,52,55,0.04)] relative">
+<div class="absolute inset-0 rounded-xl border border-outline-variant/20 pointer-events-none"></div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-label font-semibold text-on-surface-variant uppercase tracking-wider pl-1" for="password">Create password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface text-base py-3 px-4 rounded-lg border-0 focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant/50" id="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-label font-semibold text-on-surface-variant uppercase tracking-wider pl-1" for="confirm-password">Confirm password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low text-on-surface text-base py-3 px-4 rounded-lg border-0 focus:ring-2 focus:ring-primary-container focus:bg-surface-container-lowest transition-all placeholder:text-outline-variant/50" id="confirm-password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+</div>
+<!-- Warning Callout -->
+<div class="flex items-start gap-3 p-4 bg-error-container/10 rounded-lg relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-error-container"></div>
+<span class="material-symbols-outlined text-error mt-0.5 shrink-0" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 20;">warning</span>
+<p class="text-sm font-body text-on-surface-variant leading-relaxed">
+<span class="font-semibold text-error-dim">Warning:</span> This backup is end-to-end encrypted. If you lose this password, your data cannot be recovered. We cannot reset it for you.
+                </p>
+</div>
+<!-- CTA -->
+<button class="w-full py-4 mt-4 bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-full font-label font-semibold text-base shadow-[0_8px_20px_rgba(87,95,117,0.2)] hover:opacity-90 active:scale-[0.98] transition-all flex justify-center items-center gap-2" type="submit">
+                Enable Backup
+                <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0, 'wght' 600, 'GRAD' 0, 'opsz' 20;">arrow_forward</span>
+</button>
+<button class="w-full py-3 bg-transparent text-primary rounded-full font-label font-semibold text-sm hover:bg-surface-container-low transition-colors" type="button">
+                Cancel
+            </button>
+</form>
+</main>
+</body></html>

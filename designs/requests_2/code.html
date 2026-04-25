@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Requests Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "secondary": "#526074",
+                            "secondary-fixed-dim": "#c7d5ed",
+                            "on-secondary": "#f8f8ff",
+                            "on-secondary-fixed-variant": "#4e5c71",
+                            "on-secondary-container": "#455367",
+                            "on-error-container": "#6e0a12",
+                            "primary": "#575f75",
+                            "surface-container": "#eaeff2",
+                            "on-secondary-fixed": "#324053",
+                            "background": "#f7f9fb",
+                            "primary-fixed": "#dae2fd",
+                            "primary-fixed-dim": "#ccd4ee",
+                            "on-tertiary-container": "#564067",
+                            "surface-container-lowest": "#ffffff",
+                            "error": "#a83836",
+                            "on-surface-variant": "#596064",
+                            "on-primary-fixed": "#373f54",
+                            "surface": "#f7f9fb",
+                            "outline-variant": "#acb3b7",
+                            "on-primary-fixed-variant": "#535b71",
+                            "surface-variant": "#dce4e8",
+                            "on-tertiary-fixed-variant": "#604a71",
+                            "primary-container": "#dae2fd",
+                            "surface-dim": "#d4dbdf",
+                            "secondary-container": "#d5e3fc",
+                            "tertiary": "#6d567f",
+                            "secondary-dim": "#465468",
+                            "surface-container-high": "#e3e9ed",
+                            "surface-bright": "#f7f9fb",
+                            "tertiary-fixed-dim": "#d8bceb",
+                            "on-error": "#fff7f6",
+                            "on-background": "#2c3437",
+                            "on-primary-container": "#4a5167",
+                            "error-dim": "#67040d",
+                            "inverse-on-surface": "#9a9d9f",
+                            "tertiary-container": "#e6cafa",
+                            "secondary-fixed": "#d5e3fc",
+                            "tertiary-fixed": "#e6cafa",
+                            "error-container": "#fa746f",
+                            "on-primary": "#f9f8ff",
+                            "inverse-surface": "#0b0f10",
+                            "on-tertiary": "#fff6fe",
+                            "inverse-primary": "#dae2fd",
+                            "on-surface": "#2c3437",
+                            "outline": "#747c80",
+                            "on-tertiary-fixed": "#422d53",
+                            "tertiary-dim": "#604a72",
+                            "surface-container-low": "#f0f4f7",
+                            "surface-tint": "#575f75",
+                            "primary-dim": "#4b5369",
+                            "surface-container-highest": "#dce4e8"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                            "headline": ["Manrope"],
+                            "body": ["Manrope"],
+                            "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col pt-16 pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f9fb]/80 dark:bg-[#1a1c1e]/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex items-center justify-between px-6 h-16 w-full">
+<button class="text-blue-600 dark:text-blue-400 hover:bg-[#f0f4f7] dark:hover:bg-[#2c3437] transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="font-['Manrope'] text-sm tracking-[0.05rem] uppercase font-semibold text-blue-600 dark:text-blue-400">Requests</h1>
+<button class="text-blue-600 dark:text-blue-400 hover:bg-[#f0f4f7] dark:hover:bg-[#2c3437] transition-colors active:scale-95 duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow w-full max-w-md mx-auto px-4 mt-6">
+<!-- Tabs -->
+<div class="flex items-center justify-center space-x-2 bg-surface-container-low p-1 rounded-xl mb-8">
+<button class="flex-1 py-2 px-4 rounded-lg bg-surface-container-lowest shadow-[0_2px_8px_rgba(0,0,0,0.04)] text-on-surface font-semibold text-sm transition-all text-center">
+                Incoming
+            </button>
+<button class="flex-1 py-2 px-4 rounded-lg text-on-surface-variant font-medium text-sm hover:bg-surface-container-highest/50 transition-all text-center">
+                Sent
+            </button>
+</div>
+<!-- Requests List -->
+<div class="space-y-4">
+<!-- Request Item 1 -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-4 rounded-xl shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
+<div class="flex items-center space-x-3">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover bg-surface-container" data-alt="close up portrait of a young woman with natural makeup and soft lighting against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6UO1DROE_HKtlmMuE7vMslp4WxaJtuSmFdBaLUxp6C2IvOFTC29yo0jzARKXXLt0paSxs1U-qseTvH6OKOqCgqWPh2Z5k9foUMLZfZ6O0kIg8B-JkloLDE-VtgrR95ekBVxo4EVg2tzB52m35xi19eexPpj20Q2lxKsBIL5IajwBYiE6SQC_0HZ3E_HXPBNVMUGS3zzIvzR4249DuDeVT_LOVAQV0Y6XYErhZNiowLqPJgC-RnjpIZ86tDmoWxZQyCC9HhqPyHUHn"/>
+<div>
+<p class="font-semibold text-on-surface text-base">@alex_smith</p>
+<p class="text-sm text-on-surface-variant">Wants to connect</p>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-transparent border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+<button class="h-10 px-5 rounded-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-medium text-sm hover:opacity-90 transition-opacity shadow-[0_4px_12px_rgba(87,95,117,0.2)]">
+                        Accept
+                    </button>
+</div>
+</div>
+<!-- Request Item 2 -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-4 rounded-xl shadow-[0_2px_12px_rgba(0,0,0,0.02)]">
+<div class="flex items-center space-x-3">
+<img alt="Avatar" class="w-12 h-12 rounded-full object-cover bg-surface-container" data-alt="portrait of a young man with a slight smile, dramatic side lighting, dark textured background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqPQZZITrfL2FiuOZZ8YfrkriM9GI_wNdXNukzGlA321VnyqmmVDPRG5xm6qceo1j8qAtcp9Wnh6dkrbLK6v0X3aTCGRrXJTjfrOcgpMD8xoLXFo4TfB60lL2l_-zH9OpKVwu5gXbwz5vQtAzkR_dUXRol1zRcMKqENoPqua94eMhhh4KBssqEiQN58Ye_Dqx0XGcdOIOhz4CdJrCvxtYD6aF6nM9c6qhNm92PXEzAcXlOMTB6K3myDZZZ0GoZlFLfX-db8hISTc1_"/>
+<div>
+<p class="font-semibold text-on-surface text-base">@jordan_lee</p>
+<p class="text-sm text-on-surface-variant">Wants to connect</p>
+</div>
+</div>
+<div class="flex items-center space-x-2">
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-transparent border border-outline-variant/20 text-on-surface-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="close">close</span>
+</button>
+<button class="h-10 px-5 rounded-full bg-gradient-to-br from-primary to-primary-dim text-on-primary font-medium text-sm hover:opacity-90 transition-opacity shadow-[0_4px_12px_rgba(87,95,117,0.2)]">
+                        Accept
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl border-none no-border tonal-layering bg-[#f0f4f7] dark:bg-[#2c3437] shadow-[0_-4px_20px_rgba(0,0,0,0.04)] md:hidden">
+<div class="flex justify-around items-center w-full px-2 py-3 max-w-md mx-auto">
+<button class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#aeb1b5] px-4 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-wider">Messages</span>
+</button>
+<button class="flex flex-col items-center justify-center text-blue-600 dark:text-blue-400 bg-blue-50/50 dark:bg-blue-900/20 rounded-xl px-4 py-1 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="group_add">group_add</span>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-wider">Requests</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#aeb1b5] px-4 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="person_search">person_search</span>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-wider">People</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#575f75] dark:text-[#aeb1b5] px-4 py-1 hover:text-blue-500 dark:hover:text-blue-300 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span class="font-['Manrope'] text-[10px] font-bold tracking-wider">Settings</span>
+</button>
+</div>
+</nav>
+</body></html>

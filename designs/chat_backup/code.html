@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chat Backup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f0f4f7",
+                        "on-error": "#fff7f6",
+                        "inverse-on-surface": "#9a9d9f",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "primary-fixed": "#dae2fd",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "on-primary-container": "#4a5167",
+                        "secondary-container": "#d5e3fc",
+                        "surface-tint": "#575f75",
+                        "outline-variant": "#acb3b7",
+                        "surface": "#f7f9fb",
+                        "on-background": "#2c3437",
+                        "surface-dim": "#d4dbdf",
+                        "surface-bright": "#f7f9fb",
+                        "tertiary-container": "#e6cafa",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eaeff2",
+                        "surface-variant": "#dce4e8",
+                        "on-tertiary-container": "#564067",
+                        "on-tertiary": "#fff6fe",
+                        "secondary": "#526074",
+                        "on-primary-fixed-variant": "#535b71",
+                        "inverse-primary": "#dae2fd",
+                        "tertiary": "#6d567f",
+                        "on-primary": "#f9f8ff",
+                        "error": "#a83836",
+                        "surface-container-high": "#e3e9ed",
+                        "error-dim": "#67040d",
+                        "primary-dim": "#4b5369",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "primary-container": "#dae2fd",
+                        "on-primary-fixed": "#373f54",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "inverse-surface": "#0b0f10",
+                        "surface-container-highest": "#dce4e8",
+                        "error-container": "#fa746f",
+                        "primary": "#575f75",
+                        "on-surface-variant": "#596064",
+                        "on-error-container": "#6e0a12",
+                        "secondary-fixed": "#d5e3fc",
+                        "on-tertiary-fixed": "#422d53",
+                        "tertiary-fixed": "#e6cafa",
+                        "on-secondary": "#f8f8ff",
+                        "outline": "#747c80",
+                        "on-secondary-fixed": "#324053",
+                        "tertiary-dim": "#604a72",
+                        "background": "#f7f9fb",
+                        "secondary-dim": "#465468",
+                        "on-surface": "#2c3437",
+                        "on-secondary-container": "#455367",
+                        "tertiary-fixed-dim": "#d8bceb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #f7f9fb; color: #2c3437; }
+        .gradient-primary { background: linear-gradient(145deg, #575f75, #4b5369); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col items-center">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl h-16 flex items-center justify-between px-6 max-w-md mx-auto">
+<div class="flex items-center gap-4 text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="arrow_back">arrow_back</span>
+<h1 class="font-headline text-lg font-semibold tracking-tight text-on-surface">Chat Backup</h1>
+</div>
+<div class="w-6"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-md px-6 pt-24 pb-32 flex flex-col gap-8 flex-1">
+<!-- Security Shield -->
+<div class="flex justify-center">
+<div class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-full inline-flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-label text-sm font-semibold tracking-wide uppercase">End-to-End Encrypted</span>
+</div>
+</div>
+<!-- Backup Status -->
+<section class="flex flex-col items-center text-center gap-2">
+<span class="material-symbols-outlined text-5xl text-primary mb-2" data-icon="cloud_done" style="font-variation-settings: 'FILL' 1;">cloud_done</span>
+<h2 class="font-headline text-2xl font-bold text-on-surface">Local &amp; Cloud</h2>
+<p class="font-body text-sm text-on-surface-variant">Last backup: Today, 2:45 PM</p>
+</section>
+<!-- Actions -->
+<section class="flex flex-col gap-4">
+<button class="gradient-primary text-on-primary w-full py-4 rounded-full font-label font-bold text-base shadow-sm transition-transform active:scale-95 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="backup">backup</span>
+                Back up chats
+            </button>
+<button class="bg-transparent text-primary w-full py-4 rounded-full font-label font-bold text-base border border-outline-variant/20 transition-colors hover:bg-surface-container-low flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="restore">restore</span>
+                Restore from backup
+            </button>
+</section>
+<!-- Password Input -->
+<section class="bg-surface-container-low rounded-xl p-6 flex flex-col gap-4">
+<div>
+<label class="block font-label text-sm font-semibold text-on-surface mb-2" for="backup-password">Backup Password</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline border-none rounded-lg py-3 px-4 focus:ring-2 focus:ring-primary-container focus:outline-none font-body" id="backup-password" placeholder="Enter password" type="password"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl" data-icon="visibility_off">visibility_off</span>
+</button>
+</div>
+<p class="font-body text-xs text-on-surface-variant mt-2 ml-1">Required to encrypt or decrypt your backup</p>
+</div>
+</section>
+<!-- Warning -->
+<section class="bg-error-container/10 rounded-xl p-4 flex gap-4 items-start border border-error-container/20">
+<span class="material-symbols-outlined text-error mt-0.5" data-icon="warning">warning</span>
+<div>
+<h3 class="font-headline text-sm font-bold text-error">Important Warning</h3>
+<p class="font-body text-sm text-error/80 mt-1">Backup is encrypted. Cannot recover without password.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full max-w-md z-50 bg-surface/90 backdrop-blur-xl border-t border-surface-variant h-20 flex justify-around items-center px-4 pb-4">
+<!-- Messages -->
+<button class="flex flex-col items-center justify-center text-outline opacity-60 hover:opacity-100 transition-opacity px-4 py-1.5">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-label text-[10px] font-bold tracking-widest uppercase">Messages</span>
+</button>
+<!-- Calls -->
+<button class="flex flex-col items-center justify-center text-outline opacity-60 hover:opacity-100 transition-opacity px-4 py-1.5">
+<span class="material-symbols-outlined mb-1" data-icon="call">call</span>
+<span class="font-label text-[10px] font-bold tracking-widest uppercase">Calls</span>
+</button>
+<!-- Contacts -->
+<button class="flex flex-col items-center justify-center text-outline opacity-60 hover:opacity-100 transition-opacity px-4 py-1.5">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label text-[10px] font-bold tracking-widest uppercase">Contacts</span>
+</button>
+<!-- Settings (Active) -->
+<button class="flex flex-col items-center justify-center text-primary bg-primary-container/30 rounded-xl px-4 py-1.5">
+<span class="material-symbols-outlined mb-1" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-label text-[10px] font-bold tracking-widest uppercase">Settings</span>
+</button>
+</nav>
+</body></html>

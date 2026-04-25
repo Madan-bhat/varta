@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#eaeff2",
+                        "tertiary-fixed-dim": "#d8bceb",
+                        "secondary-fixed-dim": "#c7d5ed",
+                        "primary-fixed-dim": "#ccd4ee",
+                        "surface-variant": "#dce4e8",
+                        "primary-container": "#dae2fd",
+                        "on-tertiary-container": "#564067",
+                        "on-tertiary-fixed": "#422d53",
+                        "error": "#a83836",
+                        "inverse-on-surface": "#9a9d9f",
+                        "outline-variant": "#acb3b7",
+                        "on-error": "#fff7f6",
+                        "on-error-container": "#6e0a12",
+                        "surface-container-low": "#f0f4f7",
+                        "surface-tint": "#575f75",
+                        "on-secondary-fixed": "#324053",
+                        "surface-dim": "#d4dbdf",
+                        "primary-fixed": "#dae2fd",
+                        "tertiary-dim": "#604a72",
+                        "surface-container-highest": "#dce4e8",
+                        "primary-dim": "#4b5369",
+                        "error-dim": "#67040d",
+                        "primary": "#575f75",
+                        "surface-container-high": "#e3e9ed",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#6d567f",
+                        "inverse-primary": "#dae2fd",
+                        "surface": "#f7f9fb",
+                        "on-primary": "#f9f8ff",
+                        "secondary-fixed": "#d5e3fc",
+                        "outline": "#747c80",
+                        "on-primary-container": "#4a5167",
+                        "on-secondary-container": "#455367",
+                        "on-secondary": "#f8f8ff",
+                        "on-secondary-fixed-variant": "#4e5c71",
+                        "on-primary-fixed-variant": "#535b71",
+                        "secondary": "#526074",
+                        "tertiary-container": "#e6cafa",
+                        "surface-bright": "#f7f9fb",
+                        "on-tertiary": "#fff6fe",
+                        "secondary-dim": "#465468",
+                        "on-surface": "#2c3437",
+                        "inverse-surface": "#0b0f10",
+                        "background": "#f7f9fb",
+                        "secondary-container": "#d5e3fc",
+                        "on-background": "#2c3437",
+                        "on-tertiary-fixed-variant": "#604a71",
+                        "on-surface-variant": "#596064",
+                        "tertiary-fixed": "#e6cafa",
+                        "on-primary-fixed": "#373f54",
+                        "error-container": "#fa746f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 h-16 bg-[#f7f9fb]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.03)] bg-slate-100 dark:bg-slate-900 font-manrope text-slate-900 dark:text-slate-100 tracking-tight">
+<button class="hover:opacity-70 transition-opacity active:scale-95 transition-transform duration-200 flex items-center justify-center p-2 rounded-full">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-widest text-blue-600">User Profile</h1>
+<button class="hover:opacity-70 transition-opacity active:scale-95 transition-transform duration-200 flex items-center justify-center p-2 rounded-full">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-24 pb-28 px-6 flex flex-col items-center max-w-md mx-auto w-full">
+<!-- Avatar Section -->
+<div class="flex flex-col items-center mt-12 mb-16">
+<div class="relative w-40 h-40 rounded-[0.75rem] overflow-hidden shadow-[0_10px_40px_rgba(44,52,55,0.08)] bg-surface-container-lowest flex-shrink-0 mb-6 group">
+<img alt="User Avatar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close up black and white portrait of a person looking directly at camera with soft lighting and blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVC-HLrr1aV8GnRfpmKPRn3pjn3YTsCwd-HUi_XE0twxOVzdeLUc4Z6lO3iswcasQyPxCzs1ppK8wm2uSGGMmdO_wPRmAr89LUMoYhCpKyN8COCFV3rnc_7xC1ANMqCacFxYcmX0s9eqJ8EgWQmE_ypVKTJ4WN2lfPeDRzfMm6q3CeFE4RvkiNMIwYZm4eP1p8Fo33lJsYK_d8wxXsMtLiLV0eJUlqvHnhSjZSwXBKmgNHcFvPDRtXWUqyDlCrCYCVCqKSoqFheYBA"/>
+</div>
+<h2 class="text-[2rem] font-extrabold tracking-tight text-on-surface leading-tight mb-2">@alexander_h</h2>
+<p class="text-on-surface-variant text-center text-sm font-medium leading-relaxed max-w-[280px]">Building the future of private communication. Designing systems that respect user agency.</p>
+</div>
+<!-- Security Shield Chip -->
+<div class="flex items-center gap-2 bg-secondary-container px-4 py-2 rounded-full mb-12">
+<span class="material-symbols-outlined text-on-secondary-container text-sm" style="font-variation-settings: 'FILL' 1;">shield</span>
+<span class="text-on-secondary-container font-semibold tracking-wide text-xs uppercase">End-to-End Encrypted</span>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col gap-4 mt-auto">
+<button class="w-full py-4 rounded-full bg-error-container text-on-error-container font-bold tracking-wide transition-all duration-300 hover:opacity-90 active:scale-[0.98] flex justify-center items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">block</span>
+                Block User
+            </button>
+<button class="w-full py-4 rounded-full border border-outline-variant/20 text-primary font-bold tracking-wide transition-all duration-300 hover:bg-surface-container-lowest active:scale-[0.98] flex justify-center items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">flag</span>
+                Report
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-[#f7f9fb]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_-4px_30px_rgba(0,0,0,0.03)] font-manrope text-[10px] uppercase tracking-[0.05rem] font-medium no-border tonal-layering">
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors active:scale-90 transition-transform duration-150 p-2">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span>Messages</span>
+</button>
+<button class="flex flex-col items-center justify-center text-blue-600 bg-blue-50 dark:bg-blue-900/20 rounded-2xl px-4 py-1 hover:text-blue-500 transition-colors active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span>Contacts</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-blue-500 transition-colors active:scale-90 transition-transform duration-150 p-2">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span>Settings</span>
+</button>
+</nav>
+</body></html>

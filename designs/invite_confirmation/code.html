@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Send Chat Invite</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#2e333a",
+                      "outline": "#777b83",
+                      "inverse-surface": "#0c0e12",
+                      "on-tertiary-fixed-variant": "#554a73",
+                      "on-primary-fixed-variant": "#2f4e76",
+                      "on-tertiary-container": "#4b416a",
+                      "secondary-fixed": "#d8e3f8",
+                      "on-secondary": "#f8f8ff",
+                      "on-background": "#2e333a",
+                      "on-primary": "#f8f8ff",
+                      "on-error": "#fff7f6",
+                      "primary-dim": "#36547d",
+                      "error-container": "#fa746f",
+                      "secondary-dim": "#495465",
+                      "secondary-container": "#d8e3f8",
+                      "surface-bright": "#f9f9fe",
+                      "secondary-fixed-dim": "#cad5ea",
+                      "surface-container-low": "#f2f3fa",
+                      "background": "#f9f9fe",
+                      "tertiary-dim": "#574d76",
+                      "primary-container": "#afcefd",
+                      "tertiary-container": "#d8cafb",
+                      "surface-dim": "#d7dae4",
+                      "primary-fixed-dim": "#a2c0ee",
+                      "surface": "#f9f9fe",
+                      "on-tertiary": "#fdf7ff",
+                      "surface-variant": "#dfe2ec",
+                      "on-tertiary-fixed": "#382e55",
+                      "primary-fixed": "#afcefd",
+                      "surface-container-high": "#e6e8f0",
+                      "on-primary-container": "#25456c",
+                      "on-surface-variant": "#5b5f67",
+                      "tertiary-fixed-dim": "#cabded",
+                      "inverse-on-surface": "#9c9da1",
+                      "on-error-container": "#6e0a12",
+                      "error": "#a83836",
+                      "error-dim": "#67040d",
+                      "surface-container-highest": "#dfe2ec",
+                      "inverse-primary": "#afcefd",
+                      "on-secondary-container": "#485263",
+                      "surface-tint": "#426089",
+                      "on-secondary-fixed-variant": "#515c6e",
+                      "tertiary-fixed": "#d8cafb",
+                      "primary": "#426089",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#aeb2bb",
+                      "tertiary": "#645983",
+                      "on-primary-fixed": "#0d3157",
+                      "on-secondary-fixed": "#354050",
+                      "surface-container": "#eceef5",
+                      "secondary": "#556071"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Manrope"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-low text-on-surface font-body min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar from Shared Components -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg flex justify-between items-center px-6 py-4 bg-slate-200/20 dark:bg-slate-800/20">
+<button class="text-slate-700 dark:text-slate-300 hover:bg-slate-100/50 dark:hover:bg-slate-800/50 transition-colors active:scale-95 transition-transform duration-200 p-2 -ml-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-manrope font-bold text-slate-900 dark:text-slate-100 text-lg tracking-tight absolute left-1/2 -translate-x-1/2">Connect</h1>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col items-center justify-center p-6 mt-16 relative z-10">
+<!-- Confirmation Card using Tonal Architecture -->
+<div class="bg-surface-container-lowest rounded-[24px] p-8 w-full max-w-[340px] flex flex-col items-center text-center shadow-[0_12px_48px_-12px_rgba(46,51,58,0.08)] relative overflow-hidden ring-1 ring-outline-variant/10">
+<!-- Atmospheric ambient glow -->
+<div class="absolute top-0 inset-x-0 h-32 bg-gradient-to-b from-primary-container/30 to-transparent pointer-events-none"></div>
+<div class="relative z-10 flex flex-col items-center w-full mt-2">
+<!-- Avatar (Squircle per Design System) -->
+<div class="w-24 h-24 rounded-xl overflow-hidden relative mb-5 ring-4 ring-surface-container-lowest bg-surface-container-highest shadow-sm isolate">
+<!-- Inner glow simulation -->
+<div class="absolute inset-0 rounded-xl ring-2 ring-inset ring-surface-container-lowest/50 z-10 pointer-events-none"></div>
+<img class="w-full h-full object-cover z-0" data-alt="professional portrait of a young creative with stylish round glasses looking directly at the camera, soft natural studio lighting against a clean minimal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDofJnXyT_-AfLmurz2xJenvW5VTWephRPvDUsYO6jNRX9f-UNS9x0ba-qVSl4MNXQEqyuI8TqrYRlRXqJzeyWteCVivxHpAUPekosSkJnv274WSOK8L_3xXYlxphH2FOvojXmrr405d0n3NY6KjmESxw3OacZGd3SS1_cHY_tGV2C7dhRXfKRZWnT0JTrAyLEcGRtpvF-WBJ0NeIqrtxm_6bXX5JmwiOgIV3b9UrIJgQg0cbTv_rhKPcqCaSGXFTQCgJmO35QTm7sU"/>
+</div>
+<!-- Typography Hierarchy -->
+<span class="font-headline text-sm font-bold text-primary mb-1.5 tracking-wide uppercase">@alex_design</span>
+<h2 class="font-headline text-2xl font-extrabold text-on-surface mb-3 leading-tight tracking-tight">Send chat request?</h2>
+<p class="font-label text-sm text-on-surface-variant mb-8 leading-relaxed max-w-[220px]">
+                    They must accept before you can chat
+                </p>
+<!-- Actions -->
+<div class="w-full flex flex-col gap-3">
+<!-- Primary CTA with Glass & Gradient Rule -->
+<button class="w-full bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-full py-3.5 px-6 font-label font-semibold text-[15px] tracking-wide shadow-sm hover:opacity-95 active:scale-[0.98] transition-all duration-200 flex items-center justify-center gap-2">
+                        Send Invite
+                    </button>
+<!-- Secondary CTA -->
+<button class="w-full bg-transparent text-secondary py-3.5 px-6 font-label font-medium text-[15px] tracking-wide hover:bg-surface-container-highest rounded-full active:scale-[0.98] transition-all duration-200">
+                        Cancel
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar is intentionally suppressed per the "Semantic Shell Mandate" (Linear/Transactional Task) -->
+</body></html>

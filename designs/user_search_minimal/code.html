@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Search - The Messenger</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "inverse-primary": "#8582ff",
+                "inverse-surface": "#0b0f10",
+                "primary-dim": "#4135d8",
+                "primary-fixed-dim": "#5a52f0",
+                "on-tertiary-fixed": "#513254",
+                "surface-variant": "#dce4e8",
+                "on-surface": "#2c3437",
+                "secondary": "#5e5d72",
+                "surface-container-low": "#f0f4f7",
+                "outline-variant": "#acb3b7",
+                "background": "#fbfcfd",
+                "tertiary-fixed": "#fdd2fd",
+                "surface-container-high": "#e3e9ed",
+                "surface-tint": "#4e45e4",
+                "on-background": "#1e2124",
+                "tertiary": "#755478",
+                "surface": "#fbfcfd",
+                "on-tertiary-container": "#654568",
+                "on-surface-variant": "#596064",
+                "primary": "#4F46E5",
+                "surface-container-highest": "#dce4e8",
+                "on-secondary": "#fbf7ff",
+                "surface-bright": "#fbfcfd",
+                "on-primary": "#ffffff",
+                "secondary-fixed": "#e3e0f9",
+                "on-secondary-fixed": "#3e3d51",
+                "error-container": "#f97386",
+                "on-secondary-container": "#515064",
+                "on-primary-container": "#ffffff",
+                "on-primary-fixed": "#ffffff",
+                "surface-container": "#eaeff2",
+                "inverse-on-surface": "#9a9d9f",
+                "error": "#a8364b",
+                "primary-fixed": "#6760fd",
+                "on-tertiary-fixed-variant": "#704e72",
+                "on-tertiary": "#fff7fa",
+                "on-error-container": "#6e0523",
+                "on-primary-fixed-variant": "#edeaff",
+                "primary-container": "#4F46E5",
+                "surface-dim": "#d4dbdf",
+                "secondary-container": "#f0f4f7",
+                "secondary-dim": "#525166",
+                "on-error": "#fff7f7",
+                "tertiary-container": "#fdd2fd",
+                "error-dim": "#6b0221",
+                "outline": "#747c80",
+                "on-secondary-fixed-variant": "#5b596e",
+                "tertiary-fixed-dim": "#eec4ef",
+                "tertiary-dim": "#68486b",
+                "secondary-fixed-dim": "#d5d2eb",
+                "surface-container-lowest": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.5rem",
+                "lg": "0.5rem",
+                "xl": "0.5rem",
+                "full": "9999px"
+        },
+        "spacing": {},
+        "fontFamily": {
+                "headline": [
+                        "Manrope"
+                ],
+                "body": [
+                        "Manrope"
+                ],
+                "label": [
+                        "Manrope"
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+  body {
+    font-family: 'Manrope', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6, .font-headline {
+    font-family: 'Manrope', sans-serif;
+  }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-0 font-body">
+<!-- TopAppBar Web (Hidden on Mobile) -->
+<header class="hidden md:flex justify-between items-center w-full px-8 py-6 bg-background/90 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-surface-container">
+<div class="flex items-center gap-4">
+<img alt="User Profile" class="w-10 h-10 rounded-full object-cover" data-alt="close up of a professional man in a dark blue shirt with a neutral background, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZTBKciYUgXrUfbBRSCu5Kb5ubW_E1xRbqNNThcQjNplkUgIcDNaIl0O0AisUxNculIhVewmWgqknC0Spgjizq5ei-x032E_lyDSIB_6s-CTMqAkQ5vkBOW2Ukfac6uDsTZ1HEyClpi3evbBl0p63W9UdAWAGUnddhf0wx9eHxYrI89vdstl9OHGkuCMivIeMXnRoDsNNw8HjzeiO3pBs4QhlgVLZgM0AqBbLplL_JfwVfxXrT35UtBzgchKXcKVwa_Kwu41IpL4E6"/>
+<span class="font-headline text-2xl font-semibold tracking-tight text-on-background">The Messenger</span>
+</div>
+<!-- Web Navigation Cluster -->
+<nav class="flex gap-8">
+<a class="text-on-surface-variant hover:text-on-background transition-colors px-3 py-2 text-sm font-medium" href="#">Messages</a>
+<a class="text-on-background font-semibold transition-colors px-3 py-2 text-sm border-b-2 border-primary" href="#">Search</a>
+<a class="text-on-surface-variant hover:text-on-background transition-colors px-3 py-2 text-sm font-medium" href="#">Channels</a>
+<a class="text-on-surface-variant hover:text-on-background transition-colors px-3 py-2 text-sm font-medium" href="#">Settings</a>
+</nav>
+<button class="text-on-surface-variant hover:text-on-background transition-all p-2 rounded-full">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Mobile TopAppBar -->
+<header class="md:hidden flex justify-between items-center w-full px-6 py-5 bg-background/90 backdrop-blur-md docked full-width top-0 sticky z-50">
+<div class="flex items-center gap-3">
+<img alt="User Profile" class="w-8 h-8 rounded-full object-cover" data-alt="close up of a professional man in a dark blue shirt with a neutral background, natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4apS9HjVWf4EseJtkObTHhKqe6e_SDxHSat3-gF61I3wxDySyM7CR0pddfZ5lnG27NJ-IcnpdCsgrFYRKAi8p8nOqSvqBHj5asJ6FOTaHdvdpkNeF8IREl5dEzcgQzB1hQ9_078jjv8rdlHxHhUd3Z7oLPR2d7_mIutJM_3oZQkhM7aExnyCyd5Lb-DkNn_cKCcNeDewWgluPNsRHxnoAEzDS66k4KPc5Qtf6hJowi3azJlKwOvetHUm98EsUbUVSXJJMt2JyE4zb"/>
+<span class="font-headline text-xl font-semibold tracking-tight text-on-background">The Messenger</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-background transition-all p-2 rounded-full">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-2xl mx-auto px-6 pt-12 pb-32">
+<!-- Search Header Area -->
+<div class="mb-14">
+<h1 class="font-headline text-4xl leading-tight tracking-tight text-on-background mb-4 font-light">Find People</h1>
+<p class="font-body text-sm font-light text-on-surface-variant/80">Search by username or name. This is how others will find you.</p>
+</div>
+<!-- Search Input -->
+<div class="relative mb-16">
+<div class="absolute inset-y-0 left-0 pl-0 flex items-center pointer-events-none border-b border-surface-variant w-full">
+<span class="material-symbols-outlined text-on-surface-variant pl-4">search</span>
+</div>
+<input class="w-full bg-transparent text-on-background font-body text-lg py-4 pl-12 pr-4 border-b border-surface-variant focus:border-primary outline-none placeholder:text-on-surface-variant/40 transition-colors rounded-none focus:ring-0" placeholder="Search..." type="text"/>
+</div>
+<!-- Results Area (Populated) -->
+<div class="space-y-8 mb-20">
+<h2 class="font-label text-xs font-semibold text-on-surface-variant/60 uppercase tracking-[0.1em] mb-6">Live Results</h2>
+<!-- User Card 1 -->
+<div class="flex items-center justify-between group cursor-pointer py-2">
+<div class="flex items-center gap-5">
+<img alt="Alex Design" class="w-14 h-14 rounded-full object-cover" data-alt="portrait of a young woman with dark hair smiling gently, soft natural lighting, shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClIxlSA_drjd8nqgxwSKZF1FaVzD-1bhiCdHfqWtuuASCuKOOg4YvR1grTXpuoZYShKJHHW2ozFoWTMG1XoP1_GjaSdhJcTfMCOfssXKcOsbJ0VqAaPbzUuaoo_YLB2qZJOB86kmDLtjoeYsRReBphqOYsoesdyxeWWC-grISRpkf_U3mzf6YngE7lhltDnRixtTZ9-nagVUcsATuyxARbuOaxBZLVVh3NfZJXk9gS1uhN4wyslhDImaRKiREwVFwZfWASEJYIalaV"/>
+<div>
+<h3 class="font-body font-medium text-base text-on-background">Alex Rivera</h3>
+<p class="font-body font-light text-sm text-on-surface-variant/80">@alex_design</p>
+</div>
+</div>
+<button class="bg-transparent border border-outline/30 text-on-background font-label text-xs font-medium px-5 py-2 rounded-lg transition-colors hover:bg-surface-container-low hover:border-outline/50">
+          Invite
+        </button>
+</div>
+<!-- User Card 2 -->
+<div class="flex items-center justify-between group cursor-pointer py-2">
+<div class="flex items-center gap-5">
+<img alt="Sarah K" class="w-14 h-14 rounded-full object-cover" data-alt="headshot of a young woman looking confidently at the camera, soft sunlight filtering through leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4_Zd20t8Sbi317BjIT0Rj1P0vvnufP5n9n4xzxVirGwx7c2xSXx470Aef1MXyJqPhUcpuMYQIwz1KQsX5Jn3DPB_j6Zl-zVxNS9xMo3N7_nIOwhIYNWFsmV6oFU-0HLNPsmuuD2fn1gHsMUvH5i7o790AwZpBaIAdk2_LY7N3Qyy03yC5LtAcxNDWpMmkNJqN-_39vnR1AIHqOPbuU3mZffpGdXwpfg9V49UzdVKPRzFInsUTlxrc_q6fnTWfNCWQaqhcluRHWSZC"/>
+<div>
+<h3 class="font-body font-medium text-base text-on-background">Sarah K.</h3>
+<p class="font-body font-light text-sm text-on-surface-variant/80">@sarah_k</p>
+</div>
+</div>
+<button class="bg-transparent border border-outline/30 text-on-background font-label text-xs font-medium px-5 py-2 rounded-lg transition-colors hover:bg-surface-container-low hover:border-outline/50">
+          Invite
+        </button>
+</div>
+</div>
+<!-- Empty State Section (For context display) -->
+<div class="py-16 flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-surface-variant/40 text-4xl font-light">person_search</span>
+</div>
+<h3 class="font-headline text-lg font-medium text-on-surface-variant/80 mb-2">No users found</h3>
+<p class="font-body font-light text-sm text-on-surface-variant/60 max-w-[280px]">We couldn't find anyone matching that search. Try a different username.</p>
+</div>
+</main>
+<!-- BottomNavBar Mobile -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 bg-background/95 backdrop-blur-lg border-t border-surface-container flex justify-around items-center px-2 pb-8 pt-4">
+<a class="flex flex-col items-center justify-center text-on-surface-variant/70 px-4 py-2 hover:text-on-background transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mb-1">chat</span>
+<span class="font-label text-[10px] font-medium tracking-wide uppercase">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary px-4 py-2" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label text-[10px] font-semibold tracking-wide uppercase">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/70 px-4 py-2 hover:text-on-background transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mb-1">group</span>
+<span class="font-label text-[10px] font-medium tracking-wide uppercase">Channels</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant/70 px-4 py-2 hover:text-on-background transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label text-[10px] font-medium tracking-wide uppercase">Settings</span>
+</a>
+</nav>
+</body></html>
